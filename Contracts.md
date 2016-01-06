@@ -10,7 +10,7 @@ An operation will be rendered as function with the functionCode value as code.
 extends ===> :Property
 
 name | type | doc
-----|----
+----|----|----
 functionCode| -org.eclipse.uml2.uml.internal.impl.PrimitiveTypeImpl@7bfbde18 (eProxyURI: pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String)- | 
 returnType|FunctionType -org.eclipse.uml2.uml.internal.impl.EnumerationImpl@57d9d5ff (name: FunctionType, visibility: <unset>) (isLeaf: false, isAbstract: false, isFinalSpecialization: false)- |the return type of the function
  
@@ -42,7 +42,7 @@ A class tagged with this stereotype will be generated as a contract.
 extends ===> :Property
 
 name | type | doc
-----|----
+----|----|----
 ConstructorCode| -org.eclipse.uml2.uml.internal.impl.PrimitiveTypeImpl@3b3146ee (eProxyURI: pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String)- |Code for the contructor.
  
 ConstructorArgs| -org.eclipse.uml2.uml.internal.impl.PrimitiveTypeImpl@6948ed52 (eProxyURI: pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String)- |The arguments of the constructor.
@@ -57,7 +57,7 @@ Defines the mapping type. The value is defined by the 'value' property.
 extends ===> :Property
 
 name | type | doc
-----|----
+----|----|----
 value| -org.eclipse.uml2.uml.internal.impl.ClassImpl@a82d235 (eProxyURI: pathmap://UML_METAMODELS/UML.metamodel.uml#Classifier)- |Define the value of the map.
  
 
@@ -86,7 +86,7 @@ Creates a getter and/or setter for an tagged property.
 extends ===> :Property
 
 name | type | doc
-----|----
+----|----|----
 getter| -org.eclipse.uml2.uml.internal.impl.PrimitiveTypeImpl@5ed7e698 (eProxyURI: pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean)- |Set to true will generate a getter method.
  
 setter| -org.eclipse.uml2.uml.internal.impl.PrimitiveTypeImpl@10508cb2 (eProxyURI: pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean)- |Set to true generates a setter method for the property.
@@ -118,7 +118,7 @@ Defines an import for this model.
 extends ===> :Property
 
 name | type | doc
-----|----
+----|----|----
 importFilter| -org.eclipse.uml2.uml.internal.impl.PrimitiveTypeImpl@cbcbf2 (eProxyURI: pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String)- |A filter for the imports.
  
 
