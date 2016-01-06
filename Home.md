@@ -14,7 +14,7 @@ If you want you could also install the mix solidity dev. enviorment to compile a
 
 Create a model and apply the profile. Model your contracts and generate the code. Use the protected source parts to add the implementation.
 The profile is explained [here](Contracts). You could change some [preferences](Preferences).
-
+Lookup the [papyrus documentation](http://www.eclipse.org/papyrus/documentation.html).
 
 ### create a model
 

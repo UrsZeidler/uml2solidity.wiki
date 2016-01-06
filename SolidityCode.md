@@ -16,7 +16,7 @@ This text will be protected and preserved between the code generations.
 
 # an example
 
-In this useless example all features are used.
+In this useless example where all features are used.
 
 [[images/example-uml.png]]
 
