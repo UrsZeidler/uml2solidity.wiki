@@ -2,12 +2,13 @@
 
 The basic profile for solidity dapps.
 
+[[images/contracts.profile.png]]
 
 ## Function 
 
 An operation will be rendered as function with the functionCode value as code.
 
-extends ===> :Property
+extends ===> :Operation
 
 name | type | doc
 ----|----|----
@@ -30,7 +31,7 @@ extends ===> :Property
 
 An operation Tagges as Event will define an Event in the Contract.
 
-extends ===> :Property
+extends ===> :Operation
 
 
 
@@ -38,7 +39,7 @@ extends ===> :Property
 
 A class tagged with this stereotype will be generated as a contract.
 
-extends ===> :Property
+extends ===> :Class
 
 name | type | doc
 ----|----|----
@@ -65,7 +66,7 @@ value| Classifier |Define the value of the map.
 
 Defines class a an library.
 
-extends ===> :Property
+extends ===> :Class
 
 
 
@@ -73,7 +74,7 @@ extends ===> :Property
 
 A class tagged with this stereotype will be generated as a struct. So normally it is models as an inner class.
 
-extends ===> :Property
+extends ===> :Class
 
 
 
@@ -96,7 +97,7 @@ setter| Boolean |Set to true generates a setter method for the property.
 An interface tagged by this stereotype define an SCA.
 A contract implementing such an interface will take only the defines methods and not explicitly inherited this interface.
 
-extends ===> :Property
+extends ===> :Interface
 
 
 
@@ -112,7 +113,7 @@ extends ===> :Property
 
 Defines an import for this model.
 
-extends ===> :Property
+extends ===> :Import
 
 name | type | doc
 ----|----|----

@@ -41,7 +41,7 @@ apply the solidity profile to the model:
 finish the wizard:
 [[images/create-uml-model-3.png]]
 
-import the solidity types:
+import the solidity types by select the model in the modelexplorer:
 [[images/add-type-model.png]]
 
 ### generate code
@@ -49,4 +49,7 @@ import the solidity types:
 After modeling your contracts, applying the stereotypes, you can generate the solidity code. The code will be generated in a sub directory called mix. When using mix you could open this directory as mix project and the generated files are loaded into mix. Now you could start to flesh out the contracts by adding the behavior code. 
 Place your code in the protected parts. So it will stay even if you generate the code again.
  
+The generate solidity code action is available in the toolbar:
+[[images/generate-solidity.png]]
+
 
