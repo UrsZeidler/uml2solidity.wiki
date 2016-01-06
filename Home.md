@@ -2,15 +2,19 @@
 
 ## install
 
-As the software is a plugin you will need the basic software witch is the eclipse platform. It comes in a great number of flavors, as c++ dev enviorment or as java.
+As the software is a plugin you will need the basic software witch is the [eclipse platform](http://www.eclipse.org/downloads/). It comes in a great number of flavors, as c++ dev enviorment or as java.
 When you just interested in the modeling you could use the [Papyrus Downloads](http://www.eclipse.org/papyrus/download.html)
 
+After getting the eclipse platform you need to install the solidity plugins from the [updatesite]().
+
 If you want you could also install the mix solidity dev. enviorment to compile and test your contracts.
+
 
 ## use
 
 Create a model and apply the profile. Model your contracts and generate the code. Use the protected source parts to add the implementation.
 The profile is explained [here](Contracts).
+
 
 ### create a model
 
@@ -36,6 +40,9 @@ apply the solidity profile to the model:
 
 finish the wizard:
 [[images/create-uml-model-3.png]]
+
+import the solidity types:
+[[images/add-type-model.png]]
 
 ### generate code
 
