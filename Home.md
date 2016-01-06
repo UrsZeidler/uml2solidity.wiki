@@ -50,6 +50,7 @@ After modeling your contracts, applying the stereotypes, you can generate the so
 Place your code in the protected parts. So it will stay even if you generate the code again.
  
 The generate solidity code action is available in the toolbar:
+
 [[images/generate-solidity.png]]
 
-
+If you already have the mix program opened the files will be reloaded.
