@@ -1,4 +1,4 @@
-# Prefeences
+# Preferences
 
 The generator has some preferences :
 [[images/preferences.png]]
