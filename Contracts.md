@@ -11,10 +11,9 @@ extends ===> :Property
 
 name | type | doc
 ----|----|----
-functionCode| -org.eclipse.uml2.uml.internal.impl.PrimitiveTypeImpl@7bfbde18 (eProxyURI: pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String)- | 
-returnType|FunctionType -org.eclipse.uml2.uml.internal.impl.EnumerationImpl@57d9d5ff (name: FunctionType, visibility: <unset>) (isLeaf: false, isAbstract: false, isFinalSpecialization: false)- |the return type of the function
- 
-modifier| -org.eclipse.uml2.uml.internal.impl.ClassImpl@3e01e4dc (eProxyURI: pathmap://UML_METAMODELS/UML.metamodel.uml#Constraint)- |Applies the constrain an a modifier to the method.
+functionCode| String | 
+returnType|FunctionType |the return type of the function 
+modifier| Constraint |Applies the constrain an a modifier to the method.
  
 
 
@@ -43,9 +42,8 @@ extends ===> :Property
 
 name | type | doc
 ----|----|----
-ConstructorCode| -org.eclipse.uml2.uml.internal.impl.PrimitiveTypeImpl@3b3146ee (eProxyURI: pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String)- |Code for the contructor.
- 
-ConstructorArgs| -org.eclipse.uml2.uml.internal.impl.PrimitiveTypeImpl@6948ed52 (eProxyURI: pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String)- |The arguments of the constructor.
+ConstructorCode| String |Code for the contructor. 
+ConstructorArgs| String |The arguments of the constructor.
  
 
 
@@ -58,7 +56,7 @@ extends ===> :Property
 
 name | type | doc
 ----|----|----
-value| -org.eclipse.uml2.uml.internal.impl.ClassImpl@a82d235 (eProxyURI: pathmap://UML_METAMODELS/UML.metamodel.uml#Classifier)- |Define the value of the map.
+value| Classifier |Define the value of the map.
  
 
 
@@ -87,9 +85,8 @@ extends ===> :Property
 
 name | type | doc
 ----|----|----
-getter| -org.eclipse.uml2.uml.internal.impl.PrimitiveTypeImpl@5ed7e698 (eProxyURI: pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean)- |Set to true will generate a getter method.
- 
-setter| -org.eclipse.uml2.uml.internal.impl.PrimitiveTypeImpl@10508cb2 (eProxyURI: pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean)- |Set to true generates a setter method for the property.
+getter| Boolean |Set to true will generate a getter method.
+setter| Boolean |Set to true generates a setter method for the property.
  
 
 
@@ -119,7 +116,7 @@ extends ===> :Property
 
 name | type | doc
 ----|----|----
-importFilter| -org.eclipse.uml2.uml.internal.impl.PrimitiveTypeImpl@cbcbf2 (eProxyURI: pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String)- |A filter for the imports.
+importFilter| String |A filter for the imports.
  
 
 
