@@ -21,7 +21,7 @@ In this useless example where all features are used.
 [[images/example-uml.png]]
 
 	/*
-	 * Ein Kommentar.
+	 * A comment on the whole model.
 	 */
 	
 	
@@ -30,15 +30,17 @@ In this useless example where all features are used.
 		function test1() public   {
 		    
 		        // Start of user code Library.function.test1
-			// TODO implement
-		    // End of user code
+				// TODO implement
+			    // End of user code
 		}
 			
 		
 	}
 	
 	
-	
+	/*
+	 * A simple interface.
+	 */
 	contract InterfaceTest {
 	
 		
@@ -59,13 +61,13 @@ In this useless example where all features are used.
 	}
 	
 	/*
-	 * Kommentar1
+	 * The different kind of methods, also implemeting the interface.
 	 */
 	contract MethodFeatures is InterfaceTest {
 	
 	    // Start of user code MethodFeatures.attributes
-	    	// TODO implement
-	        // End of user code
+		    	// TODO implement
+		        // End of user code
 	
 		
 		event TestEvent(address t1,int t2);
@@ -74,32 +76,32 @@ In this useless example where all features are used.
 		function simpleMethod() public   {
 		    
 		        // Start of user code InterfaceTest.function.simpleMethod
-	    		// TODO implement
-	    	    // End of user code
+		    		// TODO implement
+		    	    // End of user code
 		}
 			
 		
 		function method1() public   constant  returns (bool ) {
 		    
 		        // Start of user code InterfaceTest.function.method1
-	    		// TODO implement
-	    	    // End of user code
+		    		// TODO implement
+		    	    // End of user code
 		}
 			
 		
 		function method2(uint p1,string p2) public   {
 		    
 		        // Start of user code InterfaceTest.function.method2
-	    		// TODO implement
-	    	    // End of user code
+		    		// TODO implement
+		    	    // End of user code
 		}
 			
 		
 		function method3(int p,string p2) public   returns (uint8 r1,bytes32 r2) {
 		    
 		        // Start of user code InterfaceTest.function.method3
-	    		// TODO implement
-	    	    // End of user code
+		    		// TODO implement
+		    	    // End of user code
 		}
 			
 		/*
@@ -108,8 +110,8 @@ In this useless example where all features are used.
 		function simpleOperation() public   {
 		    
 		        // Start of user code MethodFeatures.function.simpleOperation
-	    		// TODO implement
-	    	    // End of user code
+		    		// TODO implement
+		    	    // End of user code
 		}
 			
 		
@@ -117,8 +119,8 @@ In this useless example where all features are used.
 		function privateFunction() private   {
 		    
 		        // Start of user code MethodFeatures.function.privateFunction
-	    		// TODO implement
-	    	    // End of user code
+		    		// TODO implement
+		    	    // End of user code
 		}
 			
 		
@@ -126,8 +128,8 @@ In this useless example where all features are used.
 		function protectedFunction() inheritable   {
 		    
 		        // Start of user code MethodFeatures.function.protectedFunction
-	    		// TODO implement
-	    	    // End of user code
+		    		// TODO implement
+		    	    // End of user code
 		}
 			
 		
@@ -135,8 +137,8 @@ In this useless example where all features are used.
 		function packageFunction() external   {
 		    
 		        // Start of user code MethodFeatures.function.packageFunction
-	    		// TODO implement
-	    	    // End of user code
+		    		// TODO implement
+		    	    // End of user code
 		}
 			
 		
@@ -144,8 +146,8 @@ In this useless example where all features are used.
 		function functionReturn() public   constant  returns (int ) {
 		    
 		        // Start of user code MethodFeatures.function.functionReturn
-	    		// TODO implement
-	    	    // End of user code
+		    		// TODO implement
+		    	    // End of user code
 		}
 			
 		
@@ -153,19 +155,21 @@ In this useless example where all features are used.
 		function moreParameters(uint test1,address test2) public   returns (bool test3,string test4) {
 		    
 		        // Start of user code MethodFeatures.function.moreParameters
-	    		// TODO implement
-	    	    // End of user code
+		    		// TODO implement
+		    	    // End of user code
 		}
 			
 		
 	
 	    // Start of user code MethodFeatures.operations
-	    	// TODO implement
-	        // End of user code
+		    	// TODO implement
+		        // End of user code
 	
 	}
 	
-	
+	/*
+	 * An example for properties an inner types.
+	 */
 	contract Class2 {
 	    enum Enumeration { test1,test2 }
 	    
@@ -180,8 +184,8 @@ In this useless example where all features are used.
 		address public Attribute5;
 		mapping (address=>string)public Attribute6;
 	    // Start of user code Class2.attributes
-	    	// TODO implement
-	        // End of user code
+		    	// TODO implement
+		        // End of user code
 	
 		
 		// getAttribute1
@@ -215,96 +219,108 @@ In this useless example where all features are used.
 		
 	
 	    // Start of user code Class2.operations
-	    	// TODO implement
-	        // End of user code
+		    	// TODO implement
+		        // End of user code
 	
 	}
 	
-	
+	/*
+	 * Shows how a delegation property works.
+	 */
 	contract Delegation {
 	
 		MethodFeatures public methodfeatures;
 	    // Start of user code Delegation.attributes
-	    	// TODO implement
-	        // End of user code
+		    	// TODO implement
+		        // End of user code
 	
 		
 		// delegate functions from methodfeatures
 		function methodfeatures_simpleOperation()  {
 			methodfeatures.simpleOperation();    
 		    // Start of user code MethodFeatures.delegate.function.simpleOperation
-	    		// TODO implement
-	    	    // End of user code
+		    		// TODO implement
+		    	    // End of user code
 		}
 		function methodfeatures_functionReturn()  constant  returns (int ) {
 			return methodfeatures.functionReturn();
 		    // Start of user code MethodFeatures.delegate.function.functionReturn
-	    		// TODO implement
-	    	    // End of user code
+		    		// TODO implement
+		    	    // End of user code
 		}
 		function methodfeatures_moreParameters(uint test1,address test2)  returns (bool test3,string test4) {
 			var (test3,test4) = methodfeatures.moreParameters(test1,test2);
 		    // Start of user code MethodFeatures.delegate.function.moreParameters
-	    		// TODO implement
-	    	    // End of user code
+		    		// TODO implement
+		    	    // End of user code
 		}
 		
 		
 	
 	    // Start of user code Delegation.operations
-	    	// TODO implement
-	        // End of user code
+		    	// TODO implement
+		        // End of user code
 	
 	}
 	
-	
+	/*
+	 * An abstract method leads to an abstract Contact.
+	 */
 	contract Iherent is MethodFeatures {
 	
 		bool public Attribute1;
 	    // Start of user code Iherent.attributes
-	    	// TODO implement
-	        // End of user code
+		    	// TODO implement
+		        // End of user code
 	
 		
-		
+		/*
+		 * An abstract method.
+		 */
 		function anotherOP() public  
 		
 	
 	    // Start of user code Iherent.operations
-	    	// TODO implement
-	        // End of user code
+		    	// TODO implement
+		        // End of user code
 	
 	}
 	
-	
+	/*
+	 * This class will implented the abstract method.
+	 */
 	contract Class3 is Iherent {
 	
 	    // Start of user code Class3.attributes
-	    	// TODO implement
-	        // End of user code
+		    	// TODO implement
+		        // End of user code
 	
 		
-		
+		/*
+		 * An abstract method.
+		 */
 		function anotherOP() public   {
 		    
 		        // Start of user code Iherent.function.anotherOP
-	    		// TODO implement
-	    	    // End of user code
+		    		// TODO implement
+		    	    // End of user code
 		}
 			
 	
 	    // Start of user code Class3.operations
-	    	// TODO implement
-	        // End of user code
+		    	// TODO implement
+		        // End of user code
 	
 	}
 	
-	
+	/*
+	 * This class also implements a SCA.
+	 */
 	contract Class4 is Class3 {
 	
 	    // Start of user code Class4.attributes
-	    	// TODO implement
-	        // End of user code
+		    	// TODO implement
+		        // End of user code
 	
 		
 		/*
@@ -313,8 +329,8 @@ In this useless example where all features are used.
 		function totalSupply() public   constant  returns (uint256 supply) {
 		    
 		        // Start of user code TransferableFungible.function.totalSupply
-	    		// TODO implement
-	    	    // End of user code
+		    		// TODO implement
+		    	    // End of user code
 		}
 			
 		/*
@@ -323,8 +339,8 @@ In this useless example where all features are used.
 		function balanceOf(address _owner) public   constant  returns (uint256 balance) {
 		    
 		        // Start of user code TransferableFungible.function.balanceOf
-	    		// TODO implement
-	    	    // End of user code
+		    		// TODO implement
+		    	    // End of user code
 		}
 			
 		/*
@@ -333,8 +349,8 @@ In this useless example where all features are used.
 		function transfer(address _to,uint256 _value,bool success) public   {
 		    
 		        // Start of user code TransferableFungible.function.transfer
-	    		// TODO implement
-	    	    // End of user code
+		    		// TODO implement
+		    	    // End of user code
 		}
 			
 		/*
@@ -343,23 +359,26 @@ In this useless example where all features are used.
 		function transferFrom(address _from,address _to,uint256 _value) public   returns (bool success) {
 		    
 		        // Start of user code TransferableFungible.function.transferFrom
-	    		// TODO implement
-	    	    // End of user code
+		    		// TODO implement
+		    	    // End of user code
 		}
 			
 	
 	    // Start of user code Class4.operations
-	    	// TODO implement
-	        // End of user code
+		    	// TODO implement
+		        // End of user code
 	
 	}
 	
-	
+	/*
+	 * A modifier is defines as a constraint 
+	 where the name is the name and the expression is the code.
+	 */
 	contract Modifiers {
 	
 	    // Start of user code Modifiers.attributes
-		// TODO implement
-	    // End of user code
+			// TODO implement
+		    // End of user code
 	
 		modifier modifier1
 		{
@@ -372,15 +391,15 @@ In this useless example where all features are used.
 		  {
 		    
 		        // Start of user code Modifiers.function.Operation1-modifier1
-			// TODO implement
-		    // End of user code
+				// TODO implement
+			    // End of user code
 		}
 			
 		
 	
 	    // Start of user code Modifiers.operations
-		// TODO implement
-	    // End of user code
+			// TODO implement
+		    // End of user code
 	
 	}
 	
@@ -388,8 +407,8 @@ In this useless example where all features are used.
 	contract Modifier1 is Modifiers {
 	
 	    // Start of user code Modifier1.attributes
-		// TODO implement
-	    // End of user code
+			// TODO implement
+		    // End of user code
 	
 		
 		
@@ -397,15 +416,15 @@ In this useless example where all features are used.
 		  {
 		    
 		        // Start of user code Modifier1.function.Operation2
-			// TODO implement
-		    // End of user code
+				// TODO implement
+			    // End of user code
 		}
 			
 		
 	
 	    // Start of user code Modifier1.operations
-		// TODO implement
-	    // End of user code
+			// TODO implement
+		    // End of user code
 	
 	}
 	
