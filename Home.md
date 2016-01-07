@@ -5,7 +5,7 @@
 As the software is a plugin you will need the basic software witch is the [eclipse platform](http://www.eclipse.org/downloads/). It comes in a great number of flavors, as c++ dev enviorment or as java.
 When you just interested in the modeling you could use the [Papyrus Downloads](http://www.eclipse.org/papyrus/download.html)
 
-After getting the eclipse platform you need to install the solidity plugins from the [updatesite]().
+After getting the eclipse platform you need to install the solidity plugins from the updatesite: http://urszeidler.github.io/uml2solidity/uml2solidity-updatesite/.
 
 If you want you could also install the mix solidity dev. enviorment to compile and test your contracts.
 
