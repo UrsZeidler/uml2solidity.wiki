@@ -6,8 +6,16 @@ As the software is a plugin you will need the basic software witch is the [eclip
 When you just interested in the modeling you could use the [Papyrus Downloads](http://www.eclipse.org/papyrus/download.html)
 
 After getting the eclipse platform you need to install the solidity plugins from the updatesite: http://urszeidler.github.io/uml2solidity/uml2solidity-updatesite/.
+Note that this is an p2 update site, so browsing it leads to an 404 unless you are a a p2 director.
 
-If you want you could also install the mix solidity dev. enviorment to compile and test your contracts.
+select 
+
+ Help->Install New Software
+
+and paste the updatesite url in the site widget. You could checkout these eclipse [help](http://help.eclipse.org/mars/topic/org.eclipse.platform.doc.user/tasks/tasks-129.htm).
+
+To work with mix you could simple open mix and the generated directory as project. Each time you regenerate the files there will be reloaded by mix. 
+ 
 
 
 ## use
@@ -15,6 +23,15 @@ If you want you could also install the mix solidity dev. enviorment to compile a
 Create a model and apply the profile. Model your contracts and generate the code. Use the protected source parts to add the implementation.
 The profile is explained [here](Contracts). You could change some [preferences](Preferences).
 Lookup the [papyrus documentation](http://www.eclipse.org/papyrus/documentation.html).
+
+Files to generate:
+
+* [modelname].sol the contracts of this model, currently one file is written for a model.
+* [modelname].md a simple description of the model
+* [modelname].html a simple generated html interface
+* [modelname]Web3.js a simple api description 
+* .mix the configuration file for mix, refers all the generated files
+
 
 ### create a model
 
