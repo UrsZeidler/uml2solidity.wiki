@@ -8,7 +8,7 @@ The basic profile for solidity dapps.
 
 ## Library 
 
-Defines class a an library.
+Defines class a a library.
 
 extends ===> :Class
 
