@@ -51,7 +51,7 @@ modifier| Constraint |Applies the constrain an a modifier to the method.
 
 ## Delegate 
 
-Let the generate produce delegate operations defined in the type of the property. 
+Let the generator produce delegate operations defined in the type of the property. 
 
 extends ===> :Property
 
@@ -59,7 +59,7 @@ extends ===> :Property
 
 ## Event 
 
-An operation Tagges as Event will define an Event in the Contract.
+An operation tagged as Event will define an Event in the Contract.
 
 extends ===> :Operation
 

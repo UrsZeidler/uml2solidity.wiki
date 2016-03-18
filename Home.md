@@ -4,7 +4,7 @@ A uml profile and a set of acceleo code generators to model smart contracts in u
 
 ## install
 
-As the software is a plugin you will need the basic software witch is the [eclipse platform](http://www.eclipse.org/downloads/). It comes in a great number of flavors, as c++ dev enviorment or as java.
+As the software is a plugin you will need the basic software witch is the [eclipse platform](http://www.eclipse.org/downloads/). It comes in a great number of flavors, as c++ dev environment or as java.
 When you just interested in the modeling you could use the [Papyrus Downloads](http://www.eclipse.org/papyrus/download.html)
 
 After getting the eclipse platform you need to install the solidity plugins from the updatesite: http://urszeidler.github.io/uml2solidity/uml2solidity-updatesite/.
@@ -37,6 +37,8 @@ Files to generate:
 ### create a model
 
 in fast:
+You can load a template, there is a template with the profile applied and an import of the solidity type model.
+Or:
 Select new model, select and apply the solidity profile and also add the solidity types. 
 
 step by step:
