@@ -113,7 +113,7 @@ extends ===> :Property
 
 ## Import 
 
-Defines an import for this model.
+Defines an import for this model. It links the package to import.
 
 extends ===> :Import
 

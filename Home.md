@@ -7,11 +7,11 @@ A uml profile and a set of acceleo code generators to model smart contracts in u
 As the software is a plugin you will need the basic software witch is the [eclipse platform](http://www.eclipse.org/downloads/). It comes in a great number of flavors, as c++ dev environment or as java.
 When you just interested in the modeling you could use the [Papyrus Downloads](http://www.eclipse.org/papyrus/download.html)
 
-After getting the eclipse platform you need to install the solidity plugins from the updatesite: http://urszeidler.github.io/uml2solidity/uml2solidity-updatesite/.
+After getting the eclipse platform you need to install the solidity plugins from the updatesite: `http://urszeidler.github.io/uml2solidity/uml2solidity-updatesite/`.
 
 Note that this is an p2 update site, so browsing it leads to an 404 unless you are a a p2 director.
 
-select: Help->Install New Software
+select: `Help->Install New Software`
 
 and paste the updatesite url in the site widget. You could checkout these eclipse [help](http://help.eclipse.org/mars/topic/org.eclipse.platform.doc.user/tasks/tasks-129.htm).
 
@@ -27,12 +27,13 @@ Lookup the [papyrus documentation](http://www.eclipse.org/papyrus/documentation.
 
 Files to generate:
 
-* [modelname].sol the contracts of this model, currently one file is written for a model.
-* [modelname].md a simple description of the model
-* [modelname].html a simple generated html interface
-* [modelname]Web3.js a simple api description 
+* [package_name].sol the contracts of this model, currently one file is written for each package containing `contracts` or interfaces
+* [package_name].md a simple description of the model
+* [package_name].html a simple generated html interface
+* [package_name]Web3.js a simple api description 
 * .mix the configuration file for mix, refers all the generated files
 
+For more details see the [SolidityCode] section of the wiki.
 
 ### create a model
 

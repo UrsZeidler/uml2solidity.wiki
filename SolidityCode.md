@@ -2,7 +2,22 @@
 
 The code generator uses the stereotypes defines in the [profile](Contracts) and their properties to define what is generated.
 
+## packages and solidity files
 
+Uml is namespace aware and support packages, a package containing a class tagged with a `Contract` or `Library` stereotype will be generated as a file with the name of package and the suffix `'.sol'`. This is like the unit concept in pascal, not a real namespace.
+
+## visibilities     
+
+The code generator maps the uml visibility as follows:
+
+uml | solidity 
+----|----
+private|private
+protected|internal
+package|external
+public|public
+
+and applies to properties and operation tagged with the `Function` stereotype.
 
 ## protected user code
 
