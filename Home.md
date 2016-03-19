@@ -33,7 +33,7 @@ Files to generate:
 * [package_name]Web3.js a simple api description 
 * .mix the configuration file for mix, refers all the generated files
 
-For more details see the [SolidityCode] section of the wiki.
+For more details see the [solidity code generation](SolidityCode) section of the wiki.
 
 ### create a model
 
