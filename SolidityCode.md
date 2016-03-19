@@ -4,7 +4,11 @@ The code generator uses the stereotypes defines in the [profile](Contracts) and 
 
 ## packages and solidity files
 
-Uml is namespace aware and support packages, a package containing a class tagged with a `Contract` or `Library` stereotype will be generated as a file with the name of package and the suffix `'.sol'`. This is like the unit concept in pascal, not a real namespace.
+Uml is namespace aware and support packages, a package containing a class tagged with a [Contract](Contracts#Contact) or [Library](Contracts#Library) stereotype will be generated as a file with the name of package and the suffix `'.sol'`. This is like the unit concept in pascal, not a real namespace.
+
+## constructors
+
+A constructor for a contract is defined by the properties `ConstructorArgs` and `ConstructorCode` in the [Contract](Contracts#Contact) stereotype. A constructor is generated when the `ConstructorCode` is not null.
 
 ## visibilities     
 
@@ -20,6 +24,8 @@ public|public
 and applies to properties and operation tagged with the `Function` stereotype.
 
 ## protected user code
+
+The `Function` stereotype has a property `functionCode` where you could store the actual code. But as this is not a nice code editor the generated code contains special sections where the code is protected from being overridden by the generator.
 
 As the generation will override the files from time to time the user code can be placed between the comment lines:
 
