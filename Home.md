@@ -3,10 +3,10 @@
 A uml profile and a set of acceleo code generators to model smart contracts in uml and generate solidity code.
 
 * [wiki home](wiki)
- * [install](wiki#install)
- * [usage](wiki#usage)
- * [create a model](wiki#create-a-model)
- * [generate code](wiki#generate-code)
+ * [install](#install)
+ * [usage](#usage)
+ * [create a model](#create-a-model)
+ * [generate code](#generate-code)
 
 
 ## install
