@@ -2,6 +2,13 @@
 
 A uml profile and a set of acceleo code generators to model smart contracts in uml and generate solidity code.
 
+* [wiki home](wiki)
+ * [install](wiki#install)
+ * [usage](wiki#usage)
+ * [create a model](wiki#create-a-model)
+ * [generate code](wiki#generate-code)
+
+
 ## install
 
 As the software is a plugin you will need the basic software witch is the [eclipse platform](http://www.eclipse.org/downloads/). It comes in a great number of flavors, as c++ dev environment or as java.
@@ -19,7 +26,7 @@ To work with mix you could simple open mix and the generated directory as projec
  
 
 
-## use
+## usage
 
 Create a model and apply the profile. Model your contracts and generate the code. Use the protected source parts to add the implementation.
 The profile is explained [here](Contracts). You could change some [preferences](Preferences).
@@ -38,7 +45,7 @@ For more details see the [solidity code generation](SolidityCode) section of the
 ### create a model
 
 in fast:
-You can load a template, there is a template with the profile applied and an import of the solidity type model.
+`You can load a template`, there is a template with the profile applied and an import of the solidity type model.
 Or:
 Select new model, select and apply the solidity profile and also add the solidity types. 
 
