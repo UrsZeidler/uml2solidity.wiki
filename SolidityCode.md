@@ -5,6 +5,12 @@ As the generator produced a skeleton of the code, I would not advice to save the
 
 Also the editor for the code properties are not very well suited. 
 
+* toc
+ * [packages and solidity files](SolidityCode#packages-and-solidity-files)
+ * [contract constructors](SolidityCode#contract-constructors)
+ * [visibilities](SolidityCode#visibilities)
+ * [protected user code](SolidityCode#protected-user-code)
+* [an example](SolidityCode#an-example)
 
 ## packages and solidity files
 
