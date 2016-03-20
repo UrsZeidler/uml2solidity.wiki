@@ -1,14 +1,18 @@
 # Generated Solidity code
 
-The code generator uses the stereotypes defines in the [profile](Contracts) and their properties to define what is generated.
+The code generator uses the stereotypes defines in the [profile](Contracts) and their properties to define what is generated. For example some code for a function. 
+As the generator produced a skeleton of the code, I would not advice to save the implementation in the model but to use the [protected user code](SolidityCode#protectedusercode) instead, this way it is easy to start with a new implementation of the model.
+
+Also the editor for the code properties are not very well suited. 
+
 
 ## packages and solidity files
 
-Uml is namespace aware and support packages, a package containing a class tagged with a [Contract](Contracts#Contact) or [Library](Contracts#Library) stereotype will be generated as a file with the name of package and the suffix `'.sol'`. This is like the unit concept in pascal, not a real namespace.
+Uml is namespace aware and support packages, a package containing a class tagged with a [Contract](Contracts#contact) or [Library](Contracts#library) stereotype will be generated as a file with the name of package and the suffix `'.sol'`. This is like the unit concept in pascal, not a real namespace.
 
-## constructors
+## contract constructors
 
-A constructor for a contract is defined by the properties `ConstructorArgs` and `ConstructorCode` in the [Contract](Contracts#Contact) stereotype. A constructor is generated when the `ConstructorCode` is not null.
+A constructor for a contract is defined by the properties `ConstructorArgs` and `ConstructorCode` in the [Contract](Contracts#contact) stereotype. A constructor is generated when the `ConstructorCode` is not null.
 
 ## visibilities     
 
