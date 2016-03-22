@@ -23,7 +23,7 @@ select: `Help->Install New Software`
 
 and paste the updatesite url in the site widget. You could checkout these eclipse [help](http://help.eclipse.org/mars/topic/org.eclipse.platform.doc.user/tasks/tasks-129.htm).
 
-Or <a href="http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=2784342" class="drag" title="Drag to your running Eclipse workspace to install Uml to Solidity"><img class="img-responsive" src="https://marketplace.eclipse.org/sites/all/themes/solstice/public/images/marketplace/btn-install.png" alt="Drag to your running Eclipse workspace to install Uml to Solidity" /></a> for installing with the market place client.
+Or <a href="http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=2784342" class="drag" title="Drag to your running Eclipse workspace to install Uml to Solidity"><img class="img-responsive" src="https://marketplace.eclipse.org/sites/all/themes/solstice/public/images/marketplace/btn-install.png" alt="Drag to your running Eclipse workspace to install Uml to Solidity" /></a> for installing with the marketplace client.
 
 To work with mix you could simple open mix and the generated directory as project. Each time you regenerate the files there will be reloaded by mix. 
  
