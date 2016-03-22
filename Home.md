@@ -16,13 +16,14 @@ When you just interested in the modeling you could use the [Papyrus Downloads](h
 
 After getting the eclipse platform you need to install the solidity plugins from the updatesite: `http://urszeidler.github.io/uml2solidity/uml2solidity-updatesite/`. 
 
-Or <a href="http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=2784342" class="drag" title="Drag to your running Eclipse workspace to install Uml to Solidity"><img class="img-responsive" src="https://marketplace.eclipse.org/sites/all/themes/solstice/public/images/marketplace/btn-install.png" alt="Drag to your running Eclipse workspace to install Uml to Solidity" /></a> for installing with the market place client.
 
 Note that this is an p2 update site, so browsing it leads to an 404 unless you are a a p2 director.
 
 select: `Help->Install New Software`
 
 and paste the updatesite url in the site widget. You could checkout these eclipse [help](http://help.eclipse.org/mars/topic/org.eclipse.platform.doc.user/tasks/tasks-129.htm).
+
+Or <a href="http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=2784342" class="drag" title="Drag to your running Eclipse workspace to install Uml to Solidity"><img class="img-responsive" src="https://marketplace.eclipse.org/sites/all/themes/solstice/public/images/marketplace/btn-install.png" alt="Drag to your running Eclipse workspace to install Uml to Solidity" /></a> for installing with the market place client.
 
 To work with mix you could simple open mix and the generated directory as project. Each time you regenerate the files there will be reloaded by mix. 
  
