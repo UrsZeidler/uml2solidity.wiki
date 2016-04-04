@@ -8,7 +8,7 @@ The basic profile for solidity dapps.
 
 ## Library 
 
-Defines class a a library.
+Defines class as a library.
 
 extends ===> :Class
 
@@ -21,7 +21,7 @@ extends ===> :Class
 
 name | type | doc
 ----|----|----
-ConstructorCode| String |Code for the contructor. 
+ConstructorCode| String |Code for the contructor. The Constructor is __deprecated__, use a simple Function with the Class name.
 ConstructorArgs| String |The arguments of the constructor.
  
 
@@ -105,7 +105,7 @@ extends ===> :Interface
 
 ## Const 
 
-Defines a return parameter as constant.
+Defines a return parameter as constant. This is also __deprecated__, use the flag 'returnType' on the Function. 
 
 extends ===> :Property
 
