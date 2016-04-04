@@ -31,7 +31,7 @@ protected|internal
 package|external
 public|public
 
-and applies to properties and operation tagged with the `Function` stereotype.
+this is applied to properties and operation tagged with the `Function` stereotype.
 
 ## protected user code
 
@@ -92,7 +92,7 @@ In this useless example where all features are used.
 	}
 	
 	/*
-	 * The different kind of methods, also implemeting the interface.
+	 * The different kind of methods, also implementing the interface.
 	 */
 	contract MethodFeatures is InterfaceTest {
 	
@@ -199,7 +199,7 @@ In this useless example where all features are used.
 	}
 	
 	/*
-	 * An example for properties an inner types.
+	 * An example for properties and inner types.
 	 */
 	contract Class2 {
 	    enum Enumeration { test1,test2 }
@@ -297,7 +297,7 @@ In this useless example where all features are used.
 	/*
 	 * An abstract method leads to an abstract Contact.
 	 */
-	contract Iherent is MethodFeatures {
+	contract Inherited is MethodFeatures {
 	
 		bool public Attribute1;
 	    // Start of user code Iherent.attributes
@@ -318,9 +318,9 @@ In this useless example where all features are used.
 	}
 	
 	/*
-	 * This class will implented the abstract method.
+	 * This class will implemented the abstract method.
 	 */
-	contract Class3 is Iherent {
+	contract Class3 is Inherited {
 	
 	    // Start of user code Class3.attributes
 		    	// TODO implement
