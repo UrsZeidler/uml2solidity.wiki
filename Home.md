@@ -5,6 +5,7 @@ A uml profile and a set of acceleo code generators to model smart contracts in u
 * [wiki home](Home)
  * [install](#install)
  * [usage](#usage)
+ * [limits](#current-limits)
  * [create a model](#create-a-model)
  * [generate code](#generate-code)
 
