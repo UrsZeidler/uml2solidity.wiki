@@ -45,6 +45,15 @@ Files to generate:
 
 For more details see the [solidity code generation](SolidityCode) section of the wiki.
 
+### current limits
+
+Some current limits in the modeling and the code generation.
+
+* sub package are not generated in it's own folder
+
+feel free to open new [issues](https://github.com/UrsZeidler/uml2solidity/issues/).
+
+
 ### create a model
 
 in fast:
