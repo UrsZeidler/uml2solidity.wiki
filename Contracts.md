@@ -23,6 +23,7 @@ name | type | doc
 ----|----|----
 ConstructorCode| String |Code for the contructor. 
 ConstructorArgs| String |The arguments of the constructor.
+defaultFunction| Boolean |True generates a default function
  
 
 
