@@ -16,7 +16,4 @@ Compiler preferences.
 
 The generator and the compiler preferences can be configured per project properties.
 
-[[images/compiler-preferences.png]] 
-
-A compile error will be display in the error  protocol view. 
 
