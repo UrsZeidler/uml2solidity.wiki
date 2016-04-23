@@ -95,4 +95,4 @@ The generate solidity code action is available in the toolbar:
 [[images/generate-solidity.png]]
 
 If you already have the mix program opened the files will be reloaded.
-See the generated [code]([visibilities](SolidityCode)
+See the generated [code](SolidityCode) section in the wiki.
