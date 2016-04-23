@@ -5,13 +5,14 @@ A uml profile and a set of acceleo code generators to model smart contracts in u
 * [wiki home](Home)
  * [install](#install)
  * [usage](#usage)
+ * [limits](#current-limits)
  * [create a model](#create-a-model)
  * [generate code](#generate-code)
 
 
 ## install
 
-As the software is a plugin you will need the basic software which is the [eclipse platform](http://www.eclipse.org/downloads/). It comes in a great number of flavors, as c++ dev environment or as java.
+As the software is a plugin you will need the basic software which is the [eclipse platform](http://www.eclipse.org/downloads/). It comes in a great number of flavors, like c++ dev environment or java.
 When you just interested in the modeling you could use the [Papyrus Downloads](http://www.eclipse.org/papyrus/download.html)
 
 After getting the eclipse platform you need to install the solidity plugins from the updatesite: `http://urszeidler.github.io/uml2solidity/uml2solidity-updatesite/`. 
@@ -23,11 +24,11 @@ select: `Help->Install New Software`
 
 and paste the updatesite url in the site widget. You could checkout these eclipse [help](http://help.eclipse.org/mars/topic/org.eclipse.platform.doc.user/tasks/tasks-129.htm).
 
-Or <a href="http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=2784342" class="drag" title="Drag to your running Eclipse workspace to install Uml to Solidity"><img class="img-responsive" src="https://marketplace.eclipse.org/sites/all/themes/solstice/public/images/marketplace/btn-install.png" alt="Drag to your running Eclipse workspace to install Uml to Solidity" /></a> for installing with the marketplace client.
+Or <a href="http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=2784342" class="drag" title="Drag to your running Eclipse workspace to install Uml to Solidity"><img class="img-responsive" src="https://marketplace.eclipse.org/sites/all/themes/solstice/public/images/marketplace/btn-install.png" alt="Drag to your running Eclipse workspace to install Uml to Solidity" /></a> 
+for installing with the marketplace client.
 
 To work with mix you could simple open mix and the generated directory as project. Each time you regenerate the files there will be reloaded by mix. 
  
-
 
 ## usage
 

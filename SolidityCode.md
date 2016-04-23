@@ -33,7 +33,7 @@ protected|internal
 package|external
 public|public
 
-and applies to properties and operation tagged with the `Function` stereotype.
+this is applied to properties and operation tagged with the `Function` stereotype.
 
 ## protected user code
 
