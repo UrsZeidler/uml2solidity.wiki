@@ -41,7 +41,8 @@ Files to generate:
 * [package_name].sol the contracts of this model, currently one file is written for each package containing `contracts` or interfaces
 * [package_name].md a simple description of the model
 * [package_name].html a simple generated html interface
-* [package_name]Web3.js a simple api description 
+* [package_name]Web3.js a simple api description
+* [preference js controller directory/contract_name].js all the js scripts to control the html gui 
 * .mix the configuration file for mix, refers all the generated files
 
 For more details see the [solidity code generation](SolidityCode) section of the wiki.

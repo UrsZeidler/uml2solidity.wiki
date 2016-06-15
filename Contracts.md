@@ -76,7 +76,18 @@ extends ===> :Property
 
 name | type | doc
 ----|----|----
-value| Classifier |Define the value of the map.
+value| Classifier |Define the value of the mapping.
+ 
+
+## KeyMapping 
+
+Defines the mapping type. The key is defined by the 'key' property.
+
+extends ===> :Property
+
+name | type | doc
+----|----|----
+key| Classifier |Define the key of the mapping.
  
 
 
@@ -106,7 +117,7 @@ extends ===> :Interface
 
 ## Const 
 
-Defines a return parameter as constant. This is also __deprecated__, use the flag 'returnType' on the Function. 
+Defines a property of a contract as a constant, it is used for properties with a default value. 
 
 extends ===> :Property
 
