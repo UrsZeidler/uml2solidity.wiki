@@ -1,0 +1,32 @@
+## Generated JS Code
+
+In the preferences you can activate the generation of js code:
+
+For each contract package 
+Two files are generated a `[package.name/]Web3.js` and a `[package.name/]-main.js`
+
+While the `[package.name/]Web3.js` contains only the abi for each contract in a variable `[aClass.name/]Contract` the `[package.name/]-main.js` file defines a lot of js objects for each contract.
+
+* function [aClass.name/]GuiFactory() - Creates a gui for the contract
+	* this.placeDefaultGui=function(e) - Places the gui in the given element e, or document.getElementById(this.prefix+'[aClass.name/]_gui')
+	* this.createDefaultGui=function() - creates the default gui
+	* this.createAttributesGui=function() - create the attributes
+	* for each public contract function a function this.create[op.functionName()/]Gui=function()
+	* for each struc a function this.create[p.name/]StructGui=function() 
+* function [aClass.name/]Controller() - A class to update the gui with the contract
+	* this.bindGui=function() - Binds the wigets to onClick
+	* this.setAddress=function() - Set the address and the contract instance 
+	* this._updateAttributes=function ()- Update the attribute values of the gui
+	* for each public contract method a function
+* function [aClass.name/]Manager(prefix,contract) - For the contract the guifactory and the Controller are used together.
+	* this.addGui = function(e) - Add a gui for the contract at e or document.getElementById(this.prefix + 'GuiContainer')
+	* this.clearGui = function(e) - Clears the element e or document.getElementById(this.prefix + 'GuiContainer')
+	* this.updateGui = function() - Update the attributes
+* function [aClass.name/]GuiMananger(guiId) - Manages a set of contracts
+	* this.addManager = function(contract) - add a contract to the guimanager
+	* this.clearGui = function(e) - Clears the element e or document.getElementById(this.prefix)
+	* this.displayGui = function(e) - add to e or document.getElementById(this.prefix) for each contract the gui
+	* this.updateGui = function() - update all attributes
+	
+A simple html file is also written, including the `[package.name/]-main.js` and some basic elements.	
+	
