@@ -10,6 +10,8 @@ As the generator produced a skeleton of the code, I would not advice to save the
  * [protected user code](SolidityCode#protected-user-code)
 * [an example](SolidityCode#an-example)
 
+If enabled in the [preferences](Preferences) there is some [java script code](JSCode) generated.
+
 ## packages and solidity files
 
 Uml is namespace aware and support packages, a package containing a class tagged with a [Contract](Contracts#contact) or [Library](Contracts#library) stereotype will be generated as a file with the name of package and the suffix `'.sol'`. This is like the unit concept in pascal, not a real namespace.
