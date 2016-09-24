@@ -7,6 +7,7 @@ Two files are generated a `[package.name/]Web3.js` and a `[package.name/]-main.j
 
 While the `[package.name/]Web3.js` contains only the abi for each contract in a variable `[aClass.name/]Contract` the `[package.name/]-main.js` file defines a lot of js objects for each contract.
 
+* function [aClass.name/]Model(contract) - A model element which simply wrapped the contract.
 * function [aClass.name/]GuiFactory() - Creates a gui for the contract
 	* this.placeDefaultGui=function(e) - Places the gui in the given element e, or document.getElementById(this.prefix+'[aClass.name/]_gui')
 	* this.createDefaultGui=function() - creates the default gui
@@ -27,6 +28,11 @@ While the `[package.name/]Web3.js` contains only the abi for each contract in a 
 	* this.clearGui = function(e) - Clears the element e or document.getElementById(this.prefix)
 	* this.displayGui = function(e) - add to e or document.getElementById(this.prefix) for each contract the gui
 	* this.updateGui = function() - update all attributes
+* function [aClass.name/]Deployment(guiId)
+
+And for the package a 
+* function [aPackage.name.toUpperFirst()/]Page(prefix)
+	
 	
 A simple html file is also written, including the `[package.name/]-main.js` and some basic elements.	
 	

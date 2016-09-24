@@ -48,6 +48,9 @@ returnType|FunctionType |the return type of the function
 modifier| Constraint |Applies the constrain an a modifier to the method.
  
 
+## Constructor
+
+A constructor is just like a function, with the exception that it will not be used by the js code generator and therefore no js method and gui code is generated.
 
 
 ## Delegate 
