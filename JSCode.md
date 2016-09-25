@@ -14,11 +14,11 @@ While the `[package.name/]Web3.js` contains only the abi for each contract in a 
 	* this.createAttributesGui=function() - create the attributes
 	* for each public contract function a function this.create[op.functionName()/]Gui=function()
 	* for each struc a function this.create[p.name/]StructGui=function() 
-* function [aClass.name/]Controller() - A class to update the gui with the contract
+* function [aClass.name/]Controller() - A class to update the gui with the contract data
 	* this.bindGui=function() - Binds the wigets to onClick
 	* this.setAddress=function() - Set the address and the contract instance 
 	* this._updateAttributes=function ()- Update the attribute values of the gui
-	* for each public contract method a function
+	* for each public contract method a function to get the values from the gui and a call to the contact function with these values is created 
 * function [aClass.name/]Manager(prefix,contract) - For the contract the guifactory and the Controller are used together.
 	* this.addGui = function(e) - Add a gui for the contract at e or document.getElementById(this.prefix + 'GuiContainer')
 	* this.clearGui = function(e) - Clears the element e or document.getElementById(this.prefix + 'GuiContainer')
