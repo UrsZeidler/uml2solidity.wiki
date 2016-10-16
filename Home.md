@@ -32,7 +32,7 @@ To work with mix you could simple open mix and the generated directory as projec
 
 ## usage
 
-Create a model and apply the profile. Model your contracts and generate the code. Use the protected source parts to add the implementation.
+Create a model and apply the profile. Model your contracts and [generate the code](#generate-code). Use the protected source parts to add the implementation.
 The profile is explained [here](Contracts). You could change some [preferences](Preferences).
 Lookup the [papyrus documentation](http://www.eclipse.org/papyrus/documentation.html).
 
@@ -98,4 +98,4 @@ The generate solidity code is a run configuration:
 See [the launch configuration](LauchConfig)
 
 If you already have the mix program opened the files will be reloaded.
-See the generated [code](SolidityCode) section in the wiki.
+See the generated [code](SolidityCode) section in the wiki or the [js code](JSCode).

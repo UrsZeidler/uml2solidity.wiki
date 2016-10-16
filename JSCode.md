@@ -35,4 +35,10 @@ And for the package a
 	
 	
 A simple html file is also written, including the `[package.name/]-main.js` and some basic elements.	
-	
+
+
+### testCode for the contracts
+
+The generated test code is a file `[package.name/]-test.js`and a `[package.name/]-tests.html` for each contract the test.js contains a simple wrapper([aClass.name]Model) and a Test[aClass.name] is generated. The Test[aClass.name] contains a test function for each public contract function.
+
+The generated html will execute the allTests() function on each contract.
