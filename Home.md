@@ -91,9 +91,11 @@ import the solidity types by select the model in the modelexplorer:
 After modeling your contracts, applying the stereotypes, you can generate the solidity code. The code will be generated in a sub directory called mix. When using mix you could open this directory as mix project and the generated files are loaded into mix. Now you could start to flesh out the contracts by adding the behavior code. 
 Place your code in the protected parts. So it will stay even if you generate the code again.
  
-The generate solidity code action is available in the toolbar:
+The generate solidity code is a run configuration:
 
-[[images/generate-solidity.png]]
+[[images/add-launchConfig.png]]
+
+See [the launch configuration](LauchConfig)
 
 If you already have the mix program opened the files will be reloaded.
 See the generated [code](SolidityCode) section in the wiki.

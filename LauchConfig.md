@@ -19,7 +19,7 @@ you select the model to use and where to store the solidity files.
 In the Js script tab
 ![generate solidity code tab](images/LaunchConfig-2.png)
 
-you select he js options
+you select the js options
 
 ![generate solidity code tab](images/LaunchConfig-3.png)
 
