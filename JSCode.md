@@ -19,11 +19,11 @@ While the `[package.name/]Web3.js` contains only the abi for each contract in a 
 	* this.setAddress=function() - Set the address and the contract instance 
 	* this._updateAttributes=function ()- Update the attribute values of the gui
 	* for each public contract method a function to get the values from the gui and a call to the contact function with these values is created 
-* function **[aClass.name/]Manager(prefix,contract)** - For the contract the guifactory and the Controller are used together. The prefix will be used by the gui factory and the controller.
+* function **[aClass.name/]Manager(prefix,contract)** - For the contract the guifactory _[aClass.name/]GuiFactory()_ as _g_ and the Controller _[aClass.name/]Controller()_ as _c_ are used together. The prefix will be used by the gui factory and the controller.
 	* this.addGui = function(e) - Add a gui for the contract at e or document.getElementById(this.prefix + 'GuiContainer')
 	* this.clearGui = function(e) - Clears the element e or document.getElementById(this.prefix + 'GuiContainer')
 	* this.updateGui = function() - Update the attributes
-* function **[aClass.name/]GuiMananger(guiId)** - Manages a set of contracts
+* function **[aClass.name/]GuiMananger(guiId)** - The GuiManager is capable of managing a set contracts. Each contract is managed by a _[aClass.name/]Manager(prefix,contract)_ with the address as prefix. All calls like display guis are delegated to all Manager instances.
 	* this.addManager = function(contract) - add a contract to the guimanager
 	* this.clearGui = function(e) - Clears the element e or document.getElementById(this.prefix)
 	* this.displayGui = function(e) - add to e or document.getElementById(this.prefix) for each contract the gui
