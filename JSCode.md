@@ -1,6 +1,6 @@
 ## Generated JS Code
 
-In the preferences you can activate the generation of js code:
+Start the code generation per [launch configuration](LaunchConfig):
 
 For each contract package 
 Two files are generated a `[package.name/]Web3.js` and a `[package.name/]-main.js`
@@ -48,4 +48,4 @@ The generated test code is a file `[package.name/]-test.js`and a `[package.name/
 
 The functions this.printTest and this.testAE can be used to log a test result in the gui.
 
-The generated html will execute the allTests() function on each contract.
+The generated html will execute the allTests() function on each Test[aClass.name].
