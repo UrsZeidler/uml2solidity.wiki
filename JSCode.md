@@ -22,17 +22,22 @@ While the `[package.name/]Web3.js` contains only the abi for each contract in a 
 * function **[aClass.name/]Manager(prefix,contract)** - For the contract the guifactory _[aClass.name/]GuiFactory()_ as _g_ and the Controller _[aClass.name/]Controller()_ as _c_ are used together. The prefix will be used by the gui factory and the controller.
 	* this.addGui = function(e) - Add a gui for the contract at e or document.getElementById(this.prefix + 'GuiContainer')
 	* this.clearGui = function(e) - Clears the element e or document.getElementById(this.prefix + 'GuiContainer')
+	* this.createGui = function(guifactory) - Create the gui with the given guiFactory. This functions can be customized.
+	* this.createSmallGui = function(guifactory) - Create a small gui with the given guifactory.
 	* this.updateGui = function() - Update the attributes
+	* this.getContract = function() - A simple getter for the contract instance.
+	* this.watchEvents=function() - Will collect all events in an element with the id _this.eventlogPrefix+'eventLog'_.
 * function **[aClass.name/]GuiMananger(guiId)** - The GuiManager is capable of managing a set contracts. Each contract is managed by a _[aClass.name/]Manager(prefix,contract)_ with the address as prefix. All calls like display guis are delegated to all Manager instances.
-	* this.addManager = function(contract) - add a contract to the guimanager
+	* this.addManager = function(contract) - Add a contract to the guimanager.
 	* this.clearGui = function(e) - Clears the element e or document.getElementById(this.prefix)
 	* this.displayGui = function(e) - add to e or document.getElementById(this.prefix) for each contract the gui
 	* this.updateGui = function() - update all attributes
 * function **[aClass.name/]Deployment(guiId)** - Here you can collect the steps to deploy the contracts by script.
 
 And for the package a 
-* function [aPackage.name.toUpperFirst()/]Page(prefix)
-	
+* function **[aPackage.name.toUpperFirst()/]Page(prefix)** - This contains the single page dapp. There arte customized code parts where you plug the Classes together,
+	* this.placeDefaultGui=function() - Put the gui in the page.
+	* this.createDefaultGui=function() - create the actual gui, this is an method you need to implement. 	
 	
 A simple html file is also written, including the `[package.name/]-main.js` and some basic elements.	
 
