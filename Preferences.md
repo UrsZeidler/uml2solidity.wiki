@@ -1,7 +1,10 @@
 # Preferences
 
 The generator has some preferences :
-[[images/preferences.png]]
+![prefs](images/preferences.png)
+
+The preferences are used to fill the defaults in a run configuration.
+Folders with no starting '/' are handled as local/relative paths.
 
 You can change the directory in which the files are stored and also what files are generated.
 You could use an installed solidity compiler to compile the generated source code:

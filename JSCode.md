@@ -41,4 +41,6 @@ A simple html file is also written, including the `[package.name/]-main.js` and 
 
 The generated test code is a file `[package.name/]-test.js`and a `[package.name/]-tests.html` for each contract the test.js contains a simple wrapper([aClass.name]Model) and a Test[aClass.name] is generated. The Test[aClass.name] contains a test function for each public contract function.
 
+The functions this.printTest and this.testAE can be used to log a test result in the gui.
+
 The generated html will execute the allTests() function on each contract.
