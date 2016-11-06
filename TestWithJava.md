@@ -44,7 +44,7 @@ Now we need to add the dependencies for the project :
 	    </dependency>
 	  </dependencies>
 
-And this is all it's needed. We need junit and the eth-contract-api,
+And this is all it's needed. We need junit and the eth-contract-api.
 
 ### configure the code generation
 
@@ -116,5 +116,8 @@ The test contains a setup of the blockchain, and the deployment of the contract.
 	}
 
 
-The 'setup()' method simply creates the infrastructure, this is done only once per test. The method 'prepareTest()' loads the contract code from the classpath and the method 'createFixture()' will deploy 
+The 'setup()' method simply creates the infrastructure, this is done only once per test. The method 'prepareTest()' loads the contract code from the classpath and the method 'createFixture()' will deploy the contact and set the fixture field.
+
+The naming schema for the test are test\[op.name.toUpperFirst()/\]\[op.operationParameters()/\].
+For example 'testAddEntry_string_string()'.
 
