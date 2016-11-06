@@ -44,7 +44,14 @@ Now we need to add the dependencies for the project :
 	    </dependency>
 	  </dependencies>
 
-And this is all it's needed. We need junit and the eth-contract-api.
+And this is all it's needed. We need junit and the eth-contract-api. May be you need also the repository where maven finds the project.
+
+     <repository>
+        <id>bintray</id>
+        <url>https://dl.bintray.com/cubefriendly/maven/</url>
+    </repository>
+
+
 
 ### configure the code generation
 
@@ -67,11 +74,11 @@ And you are ready to go.
 
 #### the generated code
 
-For each contract a corresponding interface is created, when a function return more than one value the return value is stored in a generated dataholder named 'Return\[op.name.toUpperFirst()/\]\[op.operationReturnParameters()/\]'. You will find more information in the wiki (https://github.com/adridadou/eth-contract-api/wiki/Complex-type-mapping). When a contract extends an other contract, the test will also extends the other contract test. There will be also a test function 
+For each contract a corresponding interface is created, when a function return more than one value the return value is stored in a generated dataholder named 'Return\[op.name.toUpperFirst()/\]\[op.operationReturnParameters()/\]'. You will find more information in the wiki (https://github.com/adridadou/eth-contract-api/wiki/Complex-type-mapping). When a contract extends an other contract, the test will also extends the other contract test.
 
 For each contract a junit test is created named '\[aClass.name/\]Test', it contains a test method for each public function in the contract. For each package a TestSuite called 'All\[p.name.toUpperFirst()/\]TestSuite' is created containing all tests of this package.
 
-The test contains a setup of the blockchain, and the deployment of the contract. 
+A test contains a setup of the blockchain, and the deployment of the contract. 
 
 
 	/**
@@ -119,5 +126,25 @@ The test contains a setup of the blockchain, and the deployment of the contract.
 The 'setup()' method simply creates the infrastructure, this is done only once per test. The method 'prepareTest()' loads the contract code from the classpath and the method 'createFixture()' will deploy the contact and set the fixture field.
 
 The naming schema for the test are test\[op.name.toUpperFirst()/\]\[op.operationParameters()/\].
-For example 'testAddEntry_string_string()'.
+For example 'testAddEntry_string_string()'. All the test functions contains protected code parts where you add your test code. The contract is available in the field 'fixture'.
+
+
+	/**
+	 * Test method for  addEntry.
+	 * @throws Exception
+	 */
+	@Test
+	public void testAddEntry_string_string() throws Exception {
+		//Start of user code testAddEntry_string_string
+        assertEquals(0, fixture.count().intValue());
+        fixture.addEntry("aa","jj");
+        assertEquals(1, fixture.count().intValue());
+        fixture.addEntry("aa","jj");
+        assertEquals(2, fixture.count().intValue());
+        fixture.addEntry("aa","jj");
+        assertEquals(3, fixture.count().intValue());
+
+        //End of user code
+	}
+
 
