@@ -59,24 +59,24 @@ Now add your model and we just need to configure the code generator. As the juni
 
 ![launchConfig-forJava1](images/launchConfig-forJava1.png)
 
-So choose as generation directory for the contract code, for example, the 'src/test/resources' folder. Which is a nice place as it is on the classpath and also it is not a java code directory.
+So choose as generation directory for the contract code, for example, the `src/test/resources` folder. Which is a nice place as it is on the classpath and also it is not a java code directory.
 
 ![launchConfig-forJava1](images/launchConfig-forJava2.png)
 
-On the generate java page point the generation of the contract interfaces to a java folder, 'src/main/java' for example, as this is the place where the normal java code should go.
+On the generate java page point the generation of the contract interfaces to a java folder, `src/main/java` for example, as this is the place where the normal java code should go.
 
 You could add a package prefix which is used as a suffix to the uml packages. 
 
-For the junit tests choose the 'src/test/java' folder as maven expect the junit tests there.
+For the junit tests choose the `src/test/java` folder as maven expect the junit tests there.
 Define the type mapping, when a type is missing just add it.
 
 And you are ready to go.
 
 #### the generated code
 
-For each contract a corresponding interface is created, when a function return more than one value the return value is stored in a generated dataholder named 'Return\[op.name.toUpperFirst()/\]\[op.operationReturnParameters()/\]'. You will find more information in the wiki (https://github.com/adridadou/eth-contract-api/wiki/Complex-type-mapping). When a contract extends an other contract, the test will also extends the other contract test.
+For each contract a corresponding interface is created, when a function return more than one value the return value is stored in a generated dataholder named `Return\[op.name.toUpperFirst()/\]\[op.operationReturnParameters()/\]`. You will find more information in the wiki (https://github.com/adridadou/eth-contract-api/wiki/Complex-type-mapping). When a contract extends an other contract, the test will also extends the other contract test.
 
-For each contract a junit test is created named '\[aClass.name/\]Test', it contains a test method for each public function in the contract. For each package a TestSuite called 'All\[p.name.toUpperFirst()/\]TestSuite' is created containing all tests of this package.
+For each contract a junit test is created named `\[aClass.name/\]Test`, it contains a test method for each public function in the contract. For each package a TestSuite called `All\[p.name.toUpperFirst()/\]TestSuite` is created containing all tests of this package.
 
 A test contains a setup of the blockchain, and the deployment of the contract. 
 
@@ -123,10 +123,10 @@ A test contains a setup of the blockchain, and the deployment of the contract.
 	}
 
 
-The 'setup()' method simply creates the infrastructure, this is done only once per test. The method 'prepareTest()' loads the contract code from the classpath and the method 'createFixture()' will deploy the contact and set the fixture field.
+The `setup()` method simply creates the infrastructure, this is done only once per test. The method `prepareTest()` loads the contract code from the classpath and the method `createFixture()` will deploy the contact and set the fixture field.
 
-The naming schema for the test are test\[op.name.toUpperFirst()/\]\[op.operationParameters()/\].
-For example 'testAddEntry_string_string()'. All the test functions contains protected code parts where you add your test code. The contract is available in the field 'fixture'.
+The naming schema for the test are `test\[op.name.toUpperFirst()/\]\[op.operationParameters()/\]`.
+For example `testAddEntry_string_string()`. All the test functions contains protected code parts where you add your test code. The contract is available in the field `fixture`.
 
 
 	/**
