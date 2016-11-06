@@ -19,6 +19,10 @@ you select the model to use and where to store the solidity files.
 In the Js script tab
 ![generate solidity code tab](images/LaunchConfig-2.png)
 
+In the 'generate java' tab you can setup the generation of an java interface and junit tests, [see](TestWithJava). 
+
+![launchConfig-forJava2](images/launchConfig-forJava2.png)
+
 you select the js options
 
 ![generate solidity code tab](images/LaunchConfig-3.png)

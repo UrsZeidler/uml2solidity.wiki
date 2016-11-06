@@ -30,19 +30,19 @@ and set the group and the artifact id
 
 Now we need to add the dependencies for the project :
 
-  <dependencies>
-  	<dependency>
-  		<groupId>org.adridadou</groupId>
-  		<artifactId>eth-contract-api</artifactId>
-  		<version>0.9-SNAPSHOT</version>
-  	</dependency>
-    <dependency>
-        <groupId>junit</groupId>
-        <artifactId>junit</artifactId>
-        <version>4.12</version>
-        <scope>test</scope>
-    </dependency>
-  </dependencies>
+	  <dependencies>
+	  	<dependency>
+	  		<groupId>org.adridadou</groupId>
+	  		<artifactId>eth-contract-api</artifactId>
+	  		<version>0.9-SNAPSHOT</version>
+	  	</dependency>
+	    <dependency>
+	        <groupId>junit</groupId>
+	        <artifactId>junit</artifactId>
+	        <version>4.12</version>
+	        <scope>test</scope>
+	    </dependency>
+	  </dependencies>
 
 And this is all it's needed. We need junit and the eth-contract-api,
 
@@ -71,7 +71,7 @@ For each contract a corresponding interface is created, when a function return m
 
 For each contract a junit test is created named '\[aClass.name/\]Test', it contains a test method for each public function in the contract. For each package a TestSuite called 'All\[p.name.toUpperFirst()/\]TestSuite' is created containing all tests of this package.
 
-The test contains a setup of the blockchain, and the deployment of the contract. The method 'createFixture()' will create the contract to test it uses the first constructor on the contract.
+The test contains a setup of the blockchain, and the deployment of the contract. 
 
 
 	/**
@@ -116,5 +116,5 @@ The test contains a setup of the blockchain, and the deployment of the contract.
 	}
 
 
-
+The 'setup()' method simply creates the infrastructure, this is done only once per test. The method 'prepareTest()' loads the contract code from the classpath and the method 'createFixture()' will deploy 
 
