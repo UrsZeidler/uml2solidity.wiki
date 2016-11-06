@@ -44,8 +44,10 @@ Files to generate:
 * [package_name]Web3.js a simple api description
 * [preference js controller directory/contract_name].js all the js scripts to control the html gui 
 * .mix the configuration file for mix, refers all the generated files
+* [class_name]Test.java a junit test case for each contract
+* [package.name]TestSuite a junit test suite containing all tests generated for the packages, so for all contracts contains in this package
 
-For more details see the [solidity code generation](SolidityCode) section of the wiki.
+For more details see the [solidity code generation](SolidityCode), [the generated js code](JSCode) and the [test with java](TestWithJava) section of the wiki. The generation process is controlled by a [launch configuration](LaunchConfig).
 
 ### current limits
 
