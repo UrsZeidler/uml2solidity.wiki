@@ -24,3 +24,4 @@ you select the js options
 ![generate solidity code tab](images/LaunchConfig-3.png)
 
 some doc and extra generation options
+
