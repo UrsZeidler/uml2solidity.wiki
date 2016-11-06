@@ -74,9 +74,9 @@ And you are ready to go.
 
 #### the generated code
 
-For each contract a corresponding interface is created, when a function return more than one value the return value is stored in a generated dataholder named `Return\[op.name.toUpperFirst()/\]\[op.operationReturnParameters()/\]`. You will find more information in the wiki (https://github.com/adridadou/eth-contract-api/wiki/Complex-type-mapping). When a contract extends an other contract, the test will also extends the other contract test.
+For each contract a corresponding interface is created, when a function return more than one value the return value is stored in a generated dataholder named `Return[operation.name.toUpperFirst()/][operation.operationReturnParameters()/]`. You will find more information in the wiki (https://github.com/adridadou/eth-contract-api/wiki/Complex-type-mapping). When a contract extends an other contract, the test will also extends the other contract test.
 
-For each contract a junit test is created named `\[aClass.name/\]Test`, it contains a test method for each public function in the contract. For each package a TestSuite called `All\[p.name.toUpperFirst()/\]TestSuite` is created containing all tests of this package.
+For each contract a junit test is created named `[aClass.name/]Test`, it contains a test method for each public function in the contract. For each package a TestSuite called `All[p.name.toUpperFirst()/]TestSuite` is created containing all tests of this package.
 
 A test contains a setup of the blockchain, and the deployment of the contract. 
 
@@ -125,7 +125,7 @@ A test contains a setup of the blockchain, and the deployment of the contract.
 
 The `setup()` method simply creates the infrastructure, this is done only once per test. The method `prepareTest()` loads the contract code from the classpath and the method `createFixture()` will deploy the contact and set the fixture field.
 
-The naming schema for the test are `test\[op.name.toUpperFirst()/\]\[op.operationParameters()/\]`.
+The naming schema for the test are `test[operation.name.toUpperFirst()/][operation.operationParameters()/]`.
 For example `testAddEntry_string_string()`. All the test functions contains protected code parts where you add your test code. The contract is available in the field `fixture`.
 
 
