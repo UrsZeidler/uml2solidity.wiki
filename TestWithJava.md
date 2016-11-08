@@ -1,6 +1,6 @@
 ## Test the contract code with junit
 
-Thanks to the cool project https://github.com/adridadou/eth-contract-api it is possible to test the contract code via junit on a private blockchain, which is very nice as no blockchain sync is needed and the tests are fast and reproducible. 
+Thanks to the cool project https://github.com/adridadou/eth-contract-api it is possible to test the contract code via junit on a private blockchain/ProxyBlockchain, which is very nice as no blockchain sync is needed and the tests are fast and reproducible. 
 
 The code generator can produce the necessary interfaces for the contract and the corresponding junit tests.
 
@@ -8,7 +8,7 @@ To get all working together you will need a defined project setup.
 
 ### prequisite 
 
-In addition to the basic software ([see](Home#install)) you need the maven plugin, as we will create a maven project. 
+In addition to the basic software ([see install](Home#install)) you need the maven plugin, as we will create a maven project which resolves all dependencies for us.
 
 * maven plugin for eclipse
 
@@ -59,7 +59,7 @@ Now add your model and we just need to configure the code generator. As the juni
 
 ![launchConfig-forJava1](images/launchConfig-forJava1.png)
 
-So choose as generation directory for the contract code, for example, the `src/test/resources` folder. Which is a nice place as it is on the classpath and also it is not a java code directory.
+So choose as generation directory for the contract code, for example, the `src/test/resources` folder which is a nice place as it is on the classpath and also it is not a java code directory.
 
 ![launchConfig-forJava1](images/launchConfig-forJava2.png)
 
@@ -69,6 +69,8 @@ You could add a package prefix which is used as a suffix to the uml packages.
 
 For the junit tests choose the `src/test/java` folder as maven expect the junit tests there.
 Define the type mapping, when a type is missing just add it.
+
+The best way to map an address is currently String, and not `org.adridadou.ethereum.EthAddress` as long as https://github.com/adridadou/eth-contract-api/issues/19 is open.
 
 And you are ready to go.
 
