@@ -2,6 +2,8 @@
 
 A brief overview how to develop smart contracts with eclipse, uml and mix together.
 
+(Here is work in progress.)
+
 ## prerequisites
 
 You need eclipse and the papyrus software the best starting points are the modeling.
@@ -30,9 +32,9 @@ Add the solidity compiler in the compiler preferences if you like.
 
 A Create a simple uml model, add the registered profile.
 
-|||
-|---|---|
-|![](images/create-uml-project.png)|![](images/name-uml-model.png)|
+|create a papyrus project|name the project|
+|---|---|---|
+|![](images/create-uml-project.png)|![](images/name-uml-model.png)|![](images/create-uml-model.png)|
 
 create a papyrus project;
 [[images/create-uml-project.png]]
