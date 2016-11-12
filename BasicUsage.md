@@ -1,6 +1,6 @@
 # Basic usage
 
-A brief overview how to develop smart contracts with eclipse and mix together.
+A brief overview how to develop smart contracts with eclipse, uml and mix together.
 
 ## prerequisites
 
@@ -11,9 +11,12 @@ You need eclipse and the papyrus software the best starting points are the model
 * The JavaScript Development Tools SDK	(1.6.201.v201512010225) this is the version I found is working well
 * mix and the solidity compiler
 
+See [install](Home#install) for more details.
+
 ### workspace and project
 
 In eclipse the files are stored in the workspace and organized as projects. When you use js as frontend code it is good to convert the project to a java script project.
+If you want to use the project setup described in [junit testing with java](TestWithJava) for junit testing follow this instruction, you can always add the java script nature later on.
 
 ### preferences
 
@@ -23,6 +26,24 @@ Add the solidity compiler in the compiler preferences.
 ## create a model
 
 A Create a simple uml model, add the registered profile.
+
+||
+|---|
+|![](images/create-uml-project.png)|
+|![](images/name-uml-model.png)|
+
+create a papyrus project;
+[[images/create-uml-project.png]]
+
+name the project:
+[[images/name-uml-model.png]]
+
+select the uml model as diagram language:
+[[images/create-uml-model.png]]
+
+name the model and create a class diagramm:
+[[images/create-uml-model-1.png]]
+
 
 ### create a model from template
 
