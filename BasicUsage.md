@@ -20,17 +20,19 @@ If you want to use the project setup described in [junit testing with java](Test
 
 ### preferences
 
-Add the solidity compiler in the compiler preferences.
+The preferences are used for meaningful defaults. There are used to populate a [launch configuration](LaunchConfig) when it gets created. The properties have a global and a project scope.
+See the [preferences](Preferences) section in the wiki.
+
+Add the solidity compiler in the compiler preferences if you like.
 ![compiler-preferences](images/compiler-preferences.png)
 
 ## create a model
 
 A Create a simple uml model, add the registered profile.
 
-||
-|---|
-|![](images/create-uml-project.png)|
-|![](images/name-uml-model.png)|
+|||
+|---|---|
+|![](images/create-uml-project.png)|![](images/name-uml-model.png)|
 
 create a papyrus project;
 [[images/create-uml-project.png]]
