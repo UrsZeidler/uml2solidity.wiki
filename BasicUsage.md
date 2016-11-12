@@ -89,14 +89,21 @@ To add a contract you need to add a class and apply the Contract Stereotype. See
 #### adding fields
 
 Add Fields and assign a type.
-
-#### adding functions
-
-Contract functions are modeled by operations with the stereotype Function applied. Don't forget to set the return const to true if the function don't change the blockchain.
+Change the name and change the type.
 
 #### adding events
 
-Events are modeled also a operations, but it has the Event stereotype applied.
+Events are modeled as an operations, it has the Event stereotype applied. Parameters are modeled as parameters. A parameter has a type and a name.
+
+![](images/setEventProperties.png)  
+
+To modify the parameters double click the paramters and a editor let you change the parameter properties, like the type and the name. 
+
+#### adding functions
+
+A function is modeled as an operation, parameters can have the kind 'in' or 'return' for the input and return parameters. 
+
+Contract functions are modeled by operations with the stereotype Function applied. Don't forget to set the return const to true if the function don't change the blockchain.
 
 ### work with modifiers
 
@@ -112,11 +119,18 @@ Mappings can be express in two ways, as 'mapping' and as 'key mapping'. The main
 
 ## generate the code
 
-To generate the code, generate a launch configuration, see [launch configuration](LaunchConfig) for more details.
+To generate the code, generate a launch configuration, see [launch configuration](LaunchConfig) for more details and generate the code. Change the model and generate again.
 
 ### customize the code
 
 The code contains marker for the code generator to be left alone. Here you place you own code. When, why ever, the code between the protected gets overridden, the generator will store this in a file suffixed with `.lost`.
+
+
+	// Start of user code Library.operations
+	 here you can insert your code
+	// End of user code
+
+
 
 #### customize solidity code
 

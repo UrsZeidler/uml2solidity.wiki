@@ -4,7 +4,7 @@ Thanks to the cool project https://github.com/adridadou/eth-contract-api it is p
 
 The code generator can produce the necessary interfaces for the contract and the corresponding junit tests.
 
-To get all working together you will need a defined project setup.
+To get all working together you will need a defined project setup. A simple example project is [here](https://github.com/UrsZeidler/smart-contract-examples/tree/master/openLibrary).
 
 ### prequisite 
 
