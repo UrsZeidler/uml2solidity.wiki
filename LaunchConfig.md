@@ -17,7 +17,7 @@ And create a new start configuration:
 
 you select the model to use and where to store the solidity files. If you are working with mix for fronted development you can create a '.mix' config and a simple html file used together with the generated js code.
 You can compile the generated code, and when working with a compiler above 0.4.0 you can add a pragma to define the version.
-If you like to compile the contract after generation, define the compiler.
+If you like to compile the contract after generation, define the compiler and the output directory.
 
 
 ### generate js code

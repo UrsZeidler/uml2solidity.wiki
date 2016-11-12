@@ -9,7 +9,7 @@ A brief overview how to develop smart contracts with eclipse, uml and mix togeth
 You need eclipse and the papyrus software the best starting points are the modeling.
 
 * http://www.eclipse.org/downloads/packages/eclipse-modeling-tools/neon
-* smart-contract tools
+* smart-contract tools, you find a private build here: (http://opensource.urszeidler.de/SolidityEditor-1.0.0-SNAPSHOT.zip) Note this is a zipped update site.
 * The JavaScript Development Tools SDK	(1.6.201.v201512010225) this is the version I found is working well
 * mix and the solidity compiler
 
@@ -24,9 +24,6 @@ If you want to use the project setup described in [junit testing with java](Test
 
 The preferences are used for meaningful defaults. There are used to populate a [launch configuration](LaunchConfig) when it gets created. The properties have a global and a project scope.
 See the [preferences](Preferences) section in the wiki.
-
-Add the solidity compiler in the compiler preferences if you like.
-![compiler-preferences](images/compiler-preferences.png)
 
 ## create a model
 
@@ -63,12 +60,13 @@ To create a properly configured model use the template.
 
 ### adding stereotypes
 
-Adding model elements is defined in http://wiki.eclipse.org/Papyrus_User_Guide at short: select an element like a class from the palette and place it on the diagram. You add elements like methods and properties to the element by using the ... editor or the tool section.
+Adding model elements is defined in http://wiki.eclipse.org/Papyrus_User_Guide 
+
+In short: select an element like a class from the palette and place it on the diagram. You add elements like methods and properties to the element by using the inline editor or the tool palette.
 
 ![](images/applyStereotype.png)
 
-The properties view allows you to control what stereotypes are applied to an element. The ... section let you select a stereotype applicable for the element.
-To add a stereotype select the element and ...
+The properties view allows you to control what stereotypes are applied to an element. The Profile section let you select a stereotype applicable for the element.
 
 ### changing stereotype properties 
 
@@ -82,11 +80,11 @@ The property view is your best friend also the also the model explorer comes han
 
 ### adding elements
 
-The papyrus editor is straight forward you add new elements by selecting it in the tool palette section.
+The papyrus editor is straight forward you add new elements by selecting it in the tool palette section or the inline editor.
 
 ### adding contracts
 
-To add a contract you need to add a class and apply the Contract Stereotype.
+To add a contract you need to add a class and apply the Contract Stereotype. See the [contract profile](Contracts) for more details.
 
 #### adding fields
 
@@ -94,7 +92,7 @@ Add Fields and assign a type.
 
 #### adding functions
 
-Contract functions are modeled by operations with the stereotype Function applied.
+Contract functions are modeled by operations with the stereotype Function applied. Don't forget to set the return const to true if the function don't change the blockchain.
 
 #### adding events
 
@@ -110,9 +108,15 @@ There is a constrain 'payable' in the Types model, so you don't need to create i
  
 ### work with mappings
 
+Mappings can be express in two ways, as 'mapping' and as 'key mapping'. The main difference is the meaning of the property type, with mapping, the property type defines the key value, and with the 'key mapping' the property type describes the value type.
+
 ## generate the code
 
+To generate the code, generate a launch configuration, see [launch configuration](LaunchConfig) for more details.
+
 ### customize the code
+
+The code contains marker for the code generator to be left alone. Here you place you own code. When, why ever, the code between the protected gets overridden, the generator will store this in a file suffixed with `.lost`.
 
 #### customize solidity code
 
@@ -121,4 +125,6 @@ There is a constrain 'payable' in the Types model, so you don't need to create i
 ##### js page code
 
 ##### js test code
+
+#### java test code
 
