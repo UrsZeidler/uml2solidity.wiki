@@ -62,13 +62,18 @@ To create a properly configured project use the template.
 
 ### adding stereotypes
 
-Adding model elements is defined in http://wiki.eclipse.org/Papyrus_User_Guide and ...
+Adding model elements is defined in http://wiki.eclipse.org/Papyrus_User_Guide at short: select an element like a class from the palette and place it on the diagram. You add elements like methods and properties to the element by using the ... editor or the tool section.
 
+![](images/applyStereotype.png)
+
+The properties view allows you to control what stereotypes are applied to an element. The ... section let you select a stereotype applicable for the element.
 To add a stereotype select the element and ...
 
 ### changing stereotype properties 
 
 The stereotype properties are available at the profile tab of the properties view, there all applied stereotypes are listed together with their properties.
+
+![](images/modifyStereotype.png)
 
 ## working with the model
 
@@ -76,7 +81,7 @@ The property view is your best friend also the also the model explorer comes han
 
 ### adding elements
 
-The papyrus editor is straight forward you add new elements by selecting it in the tool section.
+The papyrus editor is straight forward you add new elements by selecting it in the tool palette section.
 
 ### adding contracts
 
@@ -88,7 +93,7 @@ Add Fields and assign a type.
 
 #### adding functions
 
-Contract functions are modeled by operations with the stereotype GFunction applied.
+Contract functions are modeled by operations with the stereotype Function applied.
 
 #### adding events
 

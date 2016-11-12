@@ -34,7 +34,7 @@ Now we need to add the dependencies for the project :
 	  	<dependency>
 	  		<groupId>org.adridadou</groupId>
 	  		<artifactId>eth-contract-api</artifactId>
-	  		<version>0.9-SNAPSHOT</version>
+	  		<version>0.9</version>
 	  	</dependency>
 	    <dependency>
 	        <groupId>junit</groupId>

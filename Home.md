@@ -92,8 +92,10 @@ import the solidity types by select the model in the modelexplorer:
 
 After modeling your contracts, applying the stereotypes, you can generate the solidity code. The code will be generated in a sub directory called mix. When using mix you could open this directory as mix project and the generated files are loaded into mix. Now you could start to flesh out the contracts by adding the behavior code. 
 Place your code in the protected parts. So it will stay even if you generate the code again.
+
+You can use [junit to test](TestWithJava) the contract code.
  
-The generate solidity code is a run configuration:
+The generate solidity code process is a run configuration:
 
 [[images/add-launchConfig.png]]
 
