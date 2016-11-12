@@ -32,7 +32,7 @@ Add the solidity compiler in the compiler preferences if you like.
 
 A Create a simple uml model, add the registered profile.
 
-|create a papyrus project|name the project|
+|create a papyrus project|name the project|select the uml model as diagram language|
 |---|---|---|
 |![](images/create-uml-project.png)|![](images/name-uml-model.png)|![](images/create-uml-model.png)|
 
