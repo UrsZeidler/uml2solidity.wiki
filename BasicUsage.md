@@ -32,9 +32,34 @@ Add the solidity compiler in the compiler preferences if you like.
 
 A Create a simple uml model, add the registered profile.
 
-|create a papyrus project|name the project|select the uml model as diagram language|
-|---|---|---|
-|![](images/create-uml-project.png)|![](images/name-uml-model.png)|![](images/create-uml-model.png)|
+|create a papyrus project|name the project|
+|---|---|
+|![](images/create-uml-project.png)|![](images/name-uml-model.png)|
+
+|select the uml model as diagram language|name the model and create a class diagramm|
+|---|---|
+|![](images/create-uml-model.png)|![](images/create-uml-model-1.png)|
+
+|create a model from the template|
+|---|
+|![](images/create-uml-from-template-1.png)|
+
+Or  :
+
+|apply the solidity profile to the model|finish the wizard|
+|---|---|
+|![](images/create-uml-model-2.png)|![](images/create-uml-model-3.png)|
+
+
+apply the solidity profile to the model:
+[[images/create-uml-model-2.png]]
+
+finish the wizard:
+[[images/create-uml-model-3.png]]
+
+import the solidity types by select the model in the modelexplorer:
+[[images/add-type-model.png]]
+
 
 create a papyrus project;
 [[images/create-uml-project.png]]
