@@ -18,6 +18,9 @@ In addition to the basic software ([see install](Home#install)) you need the mav
 |---|---|
 |![select maven1](images/selectMavenProject.png)|![select maven1](images/selectMavenProject1.png)|
 
+|At first create a maven project|create a simple project without archetypes.|and set the group and the artifact id|
+|---|---|---|
+|![select maven1](images/selectMavenProject.png)|![select maven1](images/selectMavenProject1.png)|![select maven1](images/selectMavenProject2.png)|
 
 At first create a maven project
 
