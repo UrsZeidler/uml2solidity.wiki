@@ -14,6 +14,17 @@ In addition to the basic software ([see install](Home#install)) you need the mav
 
 ### create the project
 
+| | |
+|---|---|
+|At first create a maven project
+
+![select maven1](images/selectMavenProject.png)|
+
+create a simple project without archetypes.
+
+![select maven1](images/selectMavenProject1.png)|
+
+
 At first create a maven project
 
 ![select maven1](images/selectMavenProject.png)
@@ -55,7 +66,7 @@ And this is all it's needed. We need junit and the eth-contract-api. May be you 
 
 ### configure the code generation
 
-Now add your model and we just need to configure the code generator. As the junit test will compile the solidity code the contract code need to be on the classpath. So you need to point the generation for the contract to a directory which is on the classpath. As we want execute the junit tests the contract  
+Now add your model and we just need to configure the code generator. As the junit test will compile the solidity code the contract code need to be on the classpath. So you need to point the generation for the contract to a directory which is on the classpath. 
 
 ![launchConfig-forJava1](images/launchConfig-forJava1.png)
 
@@ -84,46 +95,42 @@ A test contains a setup of the blockchain, and the deployment of the contract.
 
 
 	/**
-	 * Setup up the blockchain.
+	 * Setup up the blockchain. Add the 'EthereumFacadeProvider' property to use 
+	 * another block chain implemenation or network.
 	 */
 	@BeforeClass
 	public static void setup() {
-	    BlockchainProxy bcProxy = new BlockchainProxyTest();
-	    sender = null;
-	    ethereum = new EthereumFacade(bcProxy);
+		ECKey key = new ECKey();
+		sender = new EthAccount(key);
+		String property = System.getProperty("EthereumFacadeProvider");
+		EthereumFacadeProvider efp = new StandaloneEthereumFacadeProvider();
+		if(property!=null){
+			if (property.equalsIgnoreCase("main")) {
+				efp = new MainEthereumFacadeProvider();
+			}else if (property.equalsIgnoreCase("test")) {
+				efp = new TestnetEthereumFacadeProvider();
+			}else if (property.equalsIgnoreCase("morden")) {
+				efp = new MordenEthereumFacadeProvider();
+			}else if (property.equalsIgnoreCase("rcp")) {
+				RpcEthereumFacadeProvider rcp = new RpcEthereumFacadeProvider();
+				String url = System.getProperty("rcp-url");
+				ethereum = rcp.create(url);
+				return;//as this currently breaks the hierarchy
+			}
+		}
+		
+		ethereum = efp.create();//new EthereumFacade(bcProxy);
 	}
 
-	/**
-	 * Read the contract from the file and deploys the contract code.
-	 * @throws Exception
-	 */
-	@Before
-	public void prepareTest() throws Exception {
-		//Start of user code prepareTest
-        File contractSrc = new File(this.getClass().getResource("/mix/contract.sol").toURI());
-        contractSource = SoliditySource.from(contractSrc);        
-        createFixture();
-		//End of user code
-	}
+You could change the used blockchain implementation via system property `EthereumFacadeProvider`, adding via -D when starting the testing process for example. Currently these blockchains are supported :
 
-	/**
-	 * Create a new fixture by deploying the contract source.
-	 * @throws Exception
-	 */
-	protected void createFixture() throws Exception {
-		//Start of user code createFixture
-		String _name = "_name";
-		String _url = "_url";
-		String _description = "_description";
+* main - the main net
+* morden - for the mordem test net
+* test - for the testnet
+* rcp - to connect to an running rcp instance
+	* url - this additional property defines the url of this instance
 
-        CompletableFuture<EthAddress> address = ethereum.publishContract(contractSource, "ChecksumDatabase", sender
-				, _name, _url, _description);
-        fixtureAddress = address.get();
-        fixture = ethereum
-                .createContractProxy(contractSource, "ChecksumDatabase", address.get(), sender, ChecksumDatabase.class);
-		//End of user code
-	}
-
+This might make sense in a continuous integration scenario.  
 
 The `setup()` method simply creates the infrastructure, this is done only once per test. The method `prepareTest()` loads the contract code from the classpath and the method `createFixture()` will deploy the contact and set the fixture field.
 

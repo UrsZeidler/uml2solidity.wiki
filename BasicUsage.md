@@ -88,16 +88,17 @@ To add a contract you need to add a class and apply the Contract Stereotype. See
 
 #### adding fields
 
-Add Fields and assign a type.
+Add Fields and assign a type. A field is modeled as an attribute, it has a name, a type and a cardinality, often one. The type should be a type selected from the type package or a type you have defined and which is reachable like a inner struct.
+
 Change the name and change the type.
 
 #### adding events
 
-Events are modeled as an operations, it has the Event stereotype applied. Parameters are modeled as parameters. A parameter has a type and a name.
+Events are modeled as an operations, it has the Event stereotype applied. Parameters are modeled as parameters. A parameter need a type and a name.
 
 ![](images/setEventProperties.png)  
 
-To modify the parameters double click the paramters and a editor let you change the parameter properties, like the type and the name. 
+To modify the parameters double click the parameters and a editor let you change the parameter properties, like the type and the name. 
 
 #### adding functions
 
