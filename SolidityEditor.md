@@ -7,10 +7,12 @@ The  https://github.com/webdaford/smart-contract-tools project provides a xtext 
 
 These builds are made from my private branch (https://github.com/UrsZeidler/smart-contract-tools).
 
-*[outline to navigate in the file](SolidityEditor#outline-to-navigate-in-the-file)
-*[Syntax highlighting and folding](SolidityEditor#syntax-highlighting-and-folding)
-* [](SolidityEditor#syntax-highlighting-and-folding)
-
+* [outline to navigate in the file](SolidityEditor#outline-to-navigate-in-the-file)
+* [Syntax highlighting and folding](SolidityEditor#syntax-highlighting-and-folding)
+* [basic syntax checks](SolidityEditor#basic-syntax-checks)
+* [context sensitive code completion](SolidityEditor#context-sensitive-code-completion)
+* [context sensitive code completion](SolidityEditor#context-sensitive-code-completion)
+* [Configurable code templates](SolidityEditor#configurable-code-templates)
 
 Some of the main features:
 
@@ -24,7 +26,7 @@ Some of the main features:
 
 ![solidity-editor-highlighting](images/solidity-editor-highlighting.png)
 
-#### basic syntax checks :
+#### basic syntax checks:
 
 ![syntax-check](images/syntax-check.png)
 
