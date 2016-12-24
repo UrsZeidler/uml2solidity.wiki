@@ -24,11 +24,12 @@ basic syntax checks :
 
 context sensitive code completion:
 
+|||
 |---|---|
 |![syntax-check](images/code-completion-1.png)|![syntax-check](images/code-completion-2.png)|
 
 
-Configureable code templates:
+Configurable code templates:
 
 ![syntax-check](images/code templates-1.png)
 
