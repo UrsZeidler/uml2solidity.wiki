@@ -9,7 +9,7 @@ A brief overview how to develop smart contracts with eclipse, uml and mix togeth
 You need eclipse and the papyrus software the best starting points are the modeling.
 
 * http://www.eclipse.org/downloads/packages/eclipse-modeling-tools/neon
-* smart-contract tools, you find a private build here: (http://opensource.urszeidler.de/SolidityEditor-1.0.0-SNAPSHOT.zip) Note this is a zipped update site.
+* smart-contract tools, you find a private build here: (http://opensource.urszeidler.de/SolidityEditor-1.0.0-SNAPSHOT.zip) Note this is a zipped update site. [see more](SolidityEditor)
 * The JavaScript Development Tools SDK	(1.6.201.v201512010225) this is the version I found is working well
 * mix and the solidity compiler
 
