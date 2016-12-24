@@ -10,26 +10,28 @@ These builds are made from my private branch (https://github.com/UrsZeidler/smar
 
 Some of the main features:
 
-outline to navigate in the file:
+![outline](images/solidity-editor-overview.png)
+
+#### outline to navigate in the file:
 
 ![outline](images/solidity-editor-outline.png)
 
-Syntax highlighting and folding:
+#### Syntax highlighting and folding:
 
 ![solidity-editor-highlighting](images/solidity-editor-highlighting.png)
 
-basic syntax checks :
+#### basic syntax checks :
 
 ![syntax-check](images/syntax-check.png)
 
-context sensitive code completion:
+#### context sensitive code completion:
 
 |||
 |---|---|
 |![syntax-check](images/code-completion-1.png)|![syntax-check](images/code-completion-2.png)|
 
 
-Configurable code templates:
+#### Configurable code templates:
 
 ![syntax-check](images/code-templates-1.png)
 
