@@ -31,9 +31,9 @@ context sensitive code completion:
 
 Configurable code templates:
 
-![syntax-check](images/code templates-1.png)
+![syntax-check](images/code-templates-1.png)
 
-![syntax-check](images/code templates-2.png)
+![syntax-check](images/code-templates-2.png)
 
 
 
