@@ -12,27 +12,27 @@ Some of the main features:
 
 outline to navigate in the file:
 
-![outline](image/solidity-editor-outline.png)
+![outline](images/solidity-editor-outline.png)
 
 Syntax highlighting and folding:
 
-![solidity-editor-highlighting](image/solidity-editor-highlighting.png)
+![solidity-editor-highlighting](images/solidity-editor-highlighting.png)
 
 basic syntax checks :
 
-![syntax-check](image/syntax-check.png)
+![syntax-check](images/syntax-check.png)
 
 context sensitive code completion:
 
 |---|---|
-|![syntax-check](image/code-completion-1.png)|![syntax-check](image/code-completion-2.png)|
+|![syntax-check](images/code-completion-1.png)|![syntax-check](images/code-completion-2.png)|
 
 
 Configureable code templates:
 
-![syntax-check](image/code templates-1.png)
+![syntax-check](images/code templates-1.png)
 
-![syntax-check](image/code templates-2.png)
+![syntax-check](images/code templates-2.png)
 
 
 
