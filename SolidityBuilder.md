@@ -36,7 +36,7 @@ Uses the list of compilers to set the compiler for a project. The main preferenc
 
 ### configure builder
 
-The builder setting is taken from the project properties and will be configured via the context menu <properties> on the project.
+The builder setting is taken from the project properties and will be configured via the context menu \[properties\] on the project.
 
 ![installed compiler pref](images/solcBuilderPreferences-2.png)
 
