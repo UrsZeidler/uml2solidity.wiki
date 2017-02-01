@@ -12,7 +12,6 @@ to enable the compilation of solidity files in eclipse:
 
 The builder preferences are divided in the preferences part and the project specific setting. The builder is always configured by the project settings.
 
-![installed compiler pref](images/project-properties.png)
 
 #### Installed solidity compilers
 
@@ -38,8 +37,12 @@ Uses the list of compilers to set the compiler for a project. The main preferenc
 
 The builder setting is taken from the project properties and will be configured via the context menu _properties_ on the project.
 
+![installed compiler pref](images/project-properties.png)
+
 ![installed compiler pref](images/solcBuilderPreferences-2.png)
 
+The source directory is the directory in which the solidity files are searched, all found files will be compiled together to a combined json file defined by the 'compile to file'.
+Here you choose one of the installed compilers. Note that the 'gas optimization' is really expensive.
 
 ### enable disable builder
 
