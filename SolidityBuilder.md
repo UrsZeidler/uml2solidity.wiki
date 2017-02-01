@@ -36,14 +36,14 @@ Uses the list of compilers to set the compiler for a project. The main preferenc
 
 ### configure builder
 
-The builder setting is taken from the project properties and will be configured via the context menu \[properties\] on the project.
+The builder setting is taken from the project properties and will be configured via the context menu _properties_ on the project.
 
 ![installed compiler pref](images/solcBuilderPreferences-2.png)
 
 
 ### enable disable builder
 
-The builder is added via context menu <configure> on the project.
+The builder is added via context menu _configure_ on the project.
 
 ![installed compiler pref](images/addSolcBuilder.png)
 
