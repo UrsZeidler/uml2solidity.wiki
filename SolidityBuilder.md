@@ -42,7 +42,7 @@ The builder setting is taken from the project properties and will be configured 
 ![installed compiler pref](images/solcBuilderPreferences-2.png)
 
 The source directory is the directory in which the solidity files are searched, all found files will be compiled together to a combined json file defined by the 'compile to file'.
-Here you choose one of the installed compilers. Note that the 'gas optimization' is really expensive.
+In the combobox you choose one of the installed compilers. Note that the 'gas optimization' is really expensive.
 
 ### enable disable builder
 
