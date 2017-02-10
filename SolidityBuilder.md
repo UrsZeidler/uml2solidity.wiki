@@ -3,6 +3,13 @@
 The compiler support plugin adds preferences to manage the solidity compilers and the builder. 
 The builder uses the selected compiler to generate a combine json file from the given sources files. 
 
+* [enable/disable builder](SolidityBuilder#enable-disable-builder)
+* [solidity builder preferences](SolidityBuilder#solidity-builder-preferences)
+	*[Installed solidity compilers](SolidityBuilder#installed-solidity-compilers)
+	*[Solc Builder Preference Page](SolidityBuilder#solc-builder-preference-page)
+* [configure builder](SolidityBuilder#configure-builder)
+* [install without the modeling stuff](SolidityBuilder#install-without-the-modeling-stuff)
+
 to enable the compilation of solidity files in eclipse:
 * add the compiler to the preferences
 * add the builder to the project
