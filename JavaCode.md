@@ -9,7 +9,7 @@ To use the solidity code in the deployer place the solidity code and or the comp
 
 ### model code
 
-For each contract an a package the corresponding interface is created, it contains the public methods and the enums defined in that contract. For each function in a contract returning more than one value a dataholder class is generated. he naming schema is as following `Return_FunctionName_`+ the list of in parameter types. See https://github.com/adridadou/eth-contract-api/wiki/Complex-type-mapping for details.
+For each contract an a package the corresponding interface is created, it contains the public methods and the enums defined in that contract. For each function in a contract returning more than one value a dataholder class is generated. The naming schema is as following `Return_FunctionName_`+ the list of in parameter types. See https://github.com/adridadou/eth-contract-api/wiki/Complex-type-mapping for details.
 The same is true for events defined by the contract. The naming schema for the events is similar but started with `Event_eventName`.
 
     public interface ChecksumDatabase{
@@ -48,10 +48,11 @@ All contracts of an uml package will be generated in the corresponding java pack
 
 #### contract deployer
 
-For each package a deployer class `[packageName.toUpperFirst()/]Deployer´ is generated containing methods to deploy or instantiate a smart the smart contract.
+For each package a deployer class `[packageName.toUpperFirst()/]Deployer´ is generated containing methods to deploy or instantiate all smart contract defined in this package.
 
 The deployer will be initialized with an EthereumFacade and optional with the contract source or a compiled combined json file. When having several sol files the combined json option is the only working option by now as the way the compiler is used it does not support includes.
 
+Methods for each contract:
 * deploy[contractName] - Deploys the contract on the chain. 
 * create[contractName] - Deploys the contract on the chain and create a proxy instance for it.
 * create[contractName]Proxy - Creates a proxy instance for a given address.
@@ -77,6 +78,7 @@ You could change the used blockchain implementation via system property `Ethereu
 * custom - a freely configurable chain
 
 When setting no provider, the standalone blockchain will be used which is the best case for junit testing as it is so fast.
+Customize the parameter in the `setup()´ method and use the protected user code parts: 
 
 	private void setup() throws Exception {
 		String property = System.getProperty("EthereumFacadeProvider");
@@ -135,7 +137,7 @@ When setting no provider, the standalone blockchain will be used which is the be
 
 ### junit code
 
-For each contract a Junit Test class is generated and for each public function a test method. 
+For each contract a Junit Test class is generated and for each public function a test method. When a contract extends an other contract, the test will also extends the other contract test.
 
 For each contract a junit test is created named `[aClass.name/]Test`, it contains a test method for each public function in the contract. For each package a TestSuite called `All[packageName.toUpperFirst()/]TestSuite` is created containing all tests of this package.
 
@@ -162,7 +164,7 @@ For example `testAddEntry_string_string()`. All the test functions contains prot
 	}
 
 
-All test classes inherit from the AbstractContractTest which supplies some basic methods like loading the contract from a combined json file, it also centralize the initializing  of the tests. Loading the combined json (the compiled code) will speed up the test execution a bit, as the code get compiled each test.
+The tested contract instance is created in `createFixture()`.
 
 	/**
 	 * Create a new fixture by deploying the contract source.
@@ -182,6 +184,10 @@ All test classes inherit from the AbstractContractTest which supplies some basic
 		// End of user code
 	}
 
+Where we store the contract address as `fixtureAddress´ and call the polymorph `setFixture()´ method.
+
+
+All test classes inherit from the AbstractContractTest which supplies some basic methods like loading the contract from a combined json file, it also centralize the initializing  of the tests. Loading the combined json (the compiled code) will speed up the test execution a bit, as the code get not compiled each test.
 
 In the initTestMethod you can setup you accounts by loading key files or set accounts. The important account is the sender which is used to create the contracts.
 

@@ -50,7 +50,8 @@ Files to generate:
 * [class_name]Test.java a junit test case for each contract
 * [package.name]TestSuite a junit test suite containing all tests generated for the packages, so for all contracts contains in this package
 
-For more details see the [solidity code generation](SolidityCode), [the generated js code](JSCode) and the [test with java](TestWithJava) section of the wiki. The generation process is controlled by a [launch configuration](LaunchConfig).
+For more details see the [solidity code generation](SolidityCode), [the generated js code](JSCode) and the [java code](JavaCode) section of the wiki. The generation process is controlled by a [launch configuration](LaunchConfig).
+
 
 ### current limits
 
@@ -62,6 +63,8 @@ feel free to open new [issues](https://github.com/UrsZeidler/uml2solidity/issues
 
 
 ### create a model
+
+You could now simply use the prepared [archetype](https://github.com/UrsZeidler/smart-contract-maven-archetypes) which provides a maven project setup for eclipse and uml2solidity.
 
 in fast:
 `You can load a template`, there is a template with the profile applied and an import of the solidity type model.

@@ -1,6 +1,6 @@
 ## Test the contract code with junit
 
-** check out the [GeneratedJavaCode] section **
+** check out the [Generated Java Code](JavaCode) section **
 
 Thanks to the cool project https://github.com/adridadou/eth-contract-api it is possible to test the contract code via junit on a private blockchain/ProxyBlockchain, which is very nice as no blockchain sync is needed and the tests are fast and reproducible. 
 
