@@ -1,5 +1,7 @@
 ## Test the contract code with junit
 
+** check out the [GeneratedJavaCode] section **
+
 Thanks to the cool project https://github.com/adridadou/eth-contract-api it is possible to test the contract code via junit on a private blockchain/ProxyBlockchain, which is very nice as no blockchain sync is needed and the tests are fast and reproducible. 
 
 The code generator can produce the necessary interfaces for the contract and the corresponding junit tests.
@@ -18,6 +20,8 @@ In addition to the basic software ([see install](Home#install)) you need the mav
 |At first create a maven project|create a simple project without archetypes.|and set the group and the artifact id|
 |---|---|---|
 |![select maven1](images/selectMavenProject.png)|![select maven1](images/selectMavenProject1.png)|![select maven1](images/selectMavenProject2.png)|
+
+You could now simply use the prepared [archetype](https://github.com/UrsZeidler/smart-contract-maven-archetypes).
 
 
 #### configure the project

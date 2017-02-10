@@ -27,6 +27,8 @@ See the [preferences](Preferences) section in the wiki.
 
 ## create a model
 
+You could now simply use the prepared [archetype](https://github.com/UrsZeidler/smart-contract-maven-archetypes) which provides a maven project setup for eclipse and uml2solidity.
+
 Create a simple uml model, add the registered profile and the solidity types. Use the short cut by `load a template`.
 
 |1. create a papyrus project|2. name the project|

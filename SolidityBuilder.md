@@ -8,6 +8,14 @@ to enable the compilation of solidity files in eclipse:
 * add the builder to the project
 * configure the builder 
 
+### enable disable builder
+
+The builder is added via context menu _configure_ on the project.
+
+![installed compiler pref](images/addSolcBuilder.png)
+
+![installed compiler pref](images/removeSolcBuilder.png)
+
 ### solidity builder preferences
 
 The builder preferences are divided in the preferences part and the project specific setting. The builder is always configured by the project settings.
@@ -44,10 +52,11 @@ The builder setting is taken from the project properties and will be configured 
 The source directory is the directory in which the solidity files are searched, all found files will be compiled together to a combined json file defined by the 'compile to file'.
 In the combobox you choose one of the installed compilers. Note that the 'gas optimization' is really expensive.
 
-### enable disable builder
+### install without the modeling stuff
 
-The builder is added via context menu _configure_ on the project.
+Don't want to use the modeling approach? 
+You don't need the modeling and generation stuff to compile solidity code.
 
-![installed compiler pref](images/addSolcBuilder.png)
+The compiler feature is a separate install able feature.
 
-![installed compiler pref](images/removeSolcBuilder.png)
+![installed compiler pref](images/install-compiler.support-alone.png)

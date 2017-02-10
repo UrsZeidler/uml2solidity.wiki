@@ -28,9 +28,12 @@ Or <a href="http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=
 for installing with the marketplace client.
 
 To work with mix you could simple open mix and the generated directory as project. Each time you regenerate the files there will be reloaded by mix. 
- 
+
+Use Junit to produce fast and execute fast tests for the contracts. 
 
 ## usage
+
+You could now simply use the prepared [archetype](https://github.com/UrsZeidler/smart-contract-maven-archetypes) which provides a maven project setup for eclipse and uml2solidity.
 
 Create a model and apply the profile. Model your contracts and [generate the code](#generate-code). Use the protected source parts to add the implementation. A basic usage is [here](BasicUsage).
 The profile is explained [here](Contracts). You could change some [preferences](Preferences).
@@ -93,7 +96,7 @@ import the solidity types by select the model in the modelexplorer:
 After modeling your contracts, applying the stereotypes, you can generate the solidity code. The code will be generated in a sub directory called mix. When using mix you could open this directory as mix project and the generated files are loaded into mix. Now you could start to flesh out the contracts by adding the behavior code. 
 Place your code in the protected parts. So it will stay even if you generate the code again.
 
-You can use [junit to test](TestWithJava) the contract code.
+Generate [java code](JavaCode) like interfaces and junit tests. 
  
 The generate solidity code process is a run configuration:
 
