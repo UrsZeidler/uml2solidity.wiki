@@ -64,6 +64,6 @@ In the combobox you choose one of the installed compilers. Note that the 'gas op
 Don't want to use the modeling approach? 
 You don't need the modeling and generation stuff to compile solidity code.
 
-The compiler feature is a separate install able feature.
+The compiler feature is a separate installable feature.
 
 ![installed compiler pref](images/install-compiler.support-alone.png)
