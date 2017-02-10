@@ -14,6 +14,8 @@ These builds are made from my private branch (https://github.com/UrsZeidler/smar
 * [context sensitive code completion](SolidityEditor#context-sensitive-code-completion)
 * [Configurable code templates](SolidityEditor#configurable-code-templates)
 
+Use the [compiler feature](SolidityBuilder#install-without-the-modeling-stuff) to compile the contracts when you save.
+
 Some of the main features:
 
 ![outline](images/solidity-editor-overview.png)
