@@ -18,7 +18,7 @@ compatibility matrix
 
 For each contract an a package the corresponding interface is created, it contains the public methods and the enums defined in that contract. For each function in a contract returning more than one value a dataholder class is generated. The naming schema is as following `Return_FunctionName_`+ the list of in parameter types. See https://github.com/adridadou/eth-contract-api/wiki/Complex-type-mapping for details.
 The same is true for events defined by the contract. The naming schema for the events is similar but started with `Event_eventName`.
-
+```java
     public interface ChecksumDatabase{
 	/**
 	* The name of the tracked product.
@@ -49,7 +49,7 @@ The same is true for events defined by the contract. The naming schema for the e
 
 	//End of user code
     }
-    
+```    
 All contracts of an uml package will be generated in the corresponding java package.
 
 
@@ -86,7 +86,7 @@ You could change the used blockchain implementation via system property `Ethereu
 
 When setting no provider, the standalone blockchain will be used which is the best case for junit testing as it is so fast.
 Customize the parameter in the `setup()´ method and use the protected user code parts: 
-
+```java
 	private void setup() throws Exception {
 		String property = System.getProperty("EthereumFacadeProvider");
 		if(property!=null){
@@ -140,7 +140,7 @@ Customize the parameter in the `setup()´ method and use the protected user code
 			ethereum = EthereumFacadeProvider.forTest(builder.build());
 		}
 	}
-
+```
 
 ### junit code
 
@@ -151,7 +151,7 @@ For each contract a junit test is created named `[aClass.name/]Test`, it contain
 The naming schema for the test are `test[operation.name.toUpperFirst()/][operation.operationParameters()/]`.
 For example `testAddEntry_string_string()`. All the test functions contains protected code parts where you add your test code. The contract is available in the field `fixture`.
 
-
+```java
 	/**
 	 * Test method for  addEntry.
 	 * @throws Exception
@@ -169,10 +169,10 @@ For example `testAddEntry_string_string()`. All the test functions contains prot
 
         //End of user code
 	}
-
+```
 
 The tested contract instance is created in `createFixture()`.
-
+```java
 	/**
 	 * Create a new fixture by deploying the contract source.
 	 * @throws Exception
@@ -190,15 +190,15 @@ The tested contract instance is created in `createFixture()`.
 		setFixture(ethereum.createContractProxy(compiledContract, fixtureAddress, sender, ChecksumDatabase.class));
 		// End of user code
 	}
-
-Where we store the contract address as `fixtureAddress´ and call the polymorph `setFixture()´ method.
+```
+Where we store the contract address as `fixtureAddress` and call the polymorph `setFixture()` method.
 
 
 All test classes inherit from the AbstractContractTest which supplies some basic methods like loading the contract from a combined json file, it also centralize the initializing  of the tests. Loading the combined json (the compiled code) will speed up the test execution a bit, as the code get not compiled each test.
 
 In the initTestMethod you can setup you accounts by loading key files or set accounts. The important account is the sender which is used to create the contracts.
 
-
+```java  
 	protected static void initTest() throws Exception {
 		// Start of user code AbstractContractTest.initTest
 
@@ -222,9 +222,9 @@ In the initTestMethod you can setup you accounts by loading key files or set acc
 		}
 		// End of user code
 	}
-  
+```  
 
-A simple example can be found at https://github.com/UrsZeidler/checksumDatabase .
+A simple example can be found at https://github.com/UrsZeidler/checksumDatabase and .
 
 
 
