@@ -224,7 +224,7 @@ In the initTestMethod you can setup you accounts by loading key files or set acc
 	}
 ```  
 
-A simple example can be found at https://github.com/UrsZeidler/checksumDatabase and .
+A simple example can be found at https://github.com/UrsZeidler/checksumDatabase and [the java example](https://github.com/UrsZeidler/smart-contract-examples/blob/master/javaExample/README.md).
 
 
 
