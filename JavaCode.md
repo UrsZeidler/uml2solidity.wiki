@@ -7,6 +7,12 @@ The java codes uses the [eth-contract-api](https://github.com/adridadou/eth-cont
 The generated code fall in two parts, the model code and the test code.
 To use the solidity code in the deployer place the solidity code and or the compiled json in the src/resource folder.
 
+compatibility matrix
+|uml2solidity|eth-contrcat-api|
+|----|----|
+|1.0.9|0.16|
+|1.0.8|0.9|
+
 ### model code
 
 For each contract an a package the corresponding interface is created, it contains the public methods and the enums defined in that contract. For each function in a contract returning more than one value a dataholder class is generated. The naming schema is as following `Return_FunctionName_`+ the list of in parameter types. See https://github.com/adridadou/eth-contract-api/wiki/Complex-type-mapping for details.
