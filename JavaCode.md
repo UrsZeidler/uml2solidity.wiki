@@ -2,9 +2,9 @@
 
 Start the code generation per [launch configuration](LaunchConfig).
 
-The java codes uses the [eth-contract-api](https://github.com/adridadou/eth-contract-api) to access and interact with the blockchain. So it supports native [ethereumj](https://github.com/ethereum/ethereumj) blockchains and also rcp (throu [web3j](https://github.com/web3j/web3j)) based access. So checkout his [wiki](https://github.com/adridadou/eth-contract-api/wiki) also.
+The java codes uses the [eth-contract-api](https://github.com/adridadou/eth-contract-api) to access and interact with the blockchain. So it supports native [ethereumj](https://github.com/ethereum/ethereumj) blockchains and also rcp (throu [web3j](https://github.com/web3j/web3j)) based access. So checkout his [wiki](https://github.com/adridadou/eth-contract-api/wiki) also. Change or configure the used access implementation in the [EthereumInstance](#ethereuminstance).   
 
-The generated code fall in two parts, the model code and the test code.
+The generated code fall in two parts, the model/deployer and the test code.
 To use the solidity code in the deployer place the solidity code and or the compiled json in the src/resource folder.
 
 compatibility matrix
