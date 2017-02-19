@@ -1,7 +1,7 @@
 # Generated Solidity code
 
 The code generator uses the stereotypes defines in the [profile](Contracts) and their properties to define what is generated. For example some code for a function. 
-As the generator produced a skeleton of the code, I would not advice to save the implementation in the model but to use the [protected user code](SolidityCode#protected-user-code) instead, this way it is easy to start with a new implementation of the model. Also the editor for the code properties are not very well suited. Instead use the [solidity editor](https://github.com/UrsZeidler/uml2solidity/wiki/SolidityEditor) and configure your solc compiler for the [builder](https://github.com/UrsZeidler/uml2solidity/wiki/SolidityBuilder).
+As the generator produced a skeleton of the code, I would not advice to save the implementation in the model but to use the [protected user code](SolidityCode#protected-user-code) instead, this way it is easy to start with a new implementation of the model. Also the editor for the code properties are not very well suited. Instead use the [solidity editor](SolidityEditor) and configure your solc compiler for the [builder](SolidityBuilder).
 
 * toc
  * [packages and solidity files](SolidityCode#packages-and-solidity-files)
@@ -10,7 +10,7 @@ As the generator produced a skeleton of the code, I would not advice to save the
  * [protected user code](SolidityCode#protected-user-code)
 * [an example](SolidityCode#an-example)
 
-If enabled in the [preferences](Preferences) there is some [java script code](JSCode) generated.
+If enabled in the [preferences](Preferences) there is some [java script code](JSCode) generated and/or [java code](JavaCode).
 
 ## packages and solidity files
 
