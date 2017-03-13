@@ -114,4 +114,8 @@ public class UmlDocLaunchConfigurationTab extends AbstractUml2SolidityLaunchConf
 			Activator.logError("Error while initalize launch config.", e);
 		}
 	}
+....
 ```
+
+See how the configuration attributes correspond to the defined values of the  _de.urszeidler.eclipse.solidity.um2solidity.m2t_ extension points.
+
