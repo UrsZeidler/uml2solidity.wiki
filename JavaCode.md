@@ -11,6 +11,7 @@ compatibility matrix
 
 |uml2solidity|eth-contract-api|
 |----|----|
+|1.0.10|0.16|
 |1.0.9|0.16|
 |1.0.8|0.9|
 
