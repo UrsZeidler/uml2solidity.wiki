@@ -261,3 +261,15 @@ used by: [for (a : Actor | actorsForUseCase(uc))separator (', ')][a.name/][/for]
 
 [query public getImageUrl(element : NamedElement) : String = getConfigurationParameter(element, 'GENERATE_UML_DOC_IMAGE_URL') /]
 ```
+To access the parameter from the launch configuration the de::urszeidler::eclipse::solidity::util::uml2service transformation provides two queries. 
+
+* getBooleanConfigurationParameter(class : NamedElement, parameterId : String) : Boolean
+* getConfigurationParameter(class : NamedElement, parameterId : String) : String
+
+It is good style to create an own query access a parameter as this enables code completion also, with a sounding name, it is much easier to understand and use. In our example we use this query to access the parameter:  
+
+```markdown
+[query public getImageUrl(element : NamedElement) : String = getConfigurationParameter(element, 'GENERATE_UML_DOC_IMAGE_URL') /]
+```
+
+With this query we access the parameter provided by the launch configuration.
