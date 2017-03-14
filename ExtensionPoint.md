@@ -89,33 +89,175 @@ Register a launch config tab:
 
 Here the [**tab_class**](https://github.com/UrsZeidler/uml2solidity/blob/master/de.urszeidler.eclipse.solidity.generation.example/src/de/urszeidler/eclipse/solidity/generation/example/launch/UmlDocLaunchConfigurationTab.java) is the important attributes. It defines a tab for the launch configuration. This tab is used to define the parameters for your model to text transformation. 
 
-There are at least two parameters the launch config must provide, a boolean value defining if the transformation should run and a string value defining the target of the generation. These two parameters are defines by the **de.urszeidler.eclipse.solidity.um2solidity.m2t** extensions point. The value of the **generator_id** defines the name of the boolean parameter and the value id the **generator_target** attributes the name of the target folder parameter.
+There are at least two parameters the launch configuration tab must provide, a boolean value defining if the transformation should run and a string value defining the target of the generation. These two parameters are defines by the **de.urszeidler.eclipse.solidity.um2solidity.m2t** extensions point. The value of the **generator_id** defines the name of the boolean parameter and the value id the **generator_target** attributes the name of the target folder parameter.
 
 
 ```java
 public class UmlDocLaunchConfigurationTab extends AbstractUml2SolidityLaunchConfigurationTab {
 	private static final String GENERATE_UML_DOC_TARGET = "de.urszeidler.eclipse.solidity.generation.example.usecaseDocTarget";
 	private static final String GENERATE_UML_DOC = "de.urszeidler.eclipse.solidity.generation.example.useCaseDoc";
+	private static final String GENERATE_UML_DOC_IMAGE_URL = "GENERATE_UML_DOC_IMAGE_URL";
+	private Text targetText;
+	private Button btnGenerateUmlDoc;
+	private Text imageUrlText;
 
-....
+	/**
+	 * @wbp.parser.entryPoint
+	 */
+	@Override
+	public void createControl(Composite parent) {
+		Composite mainComposite = new Composite(parent, SWT.NONE);
+		mainComposite.setLayout(new GridLayout(1, true));
+		setControl(mainComposite);
+		
+		Group grpUmlDoc = new Group(mainComposite, SWT.NONE);
+		grpUmlDoc.setText("uml use case doc");
+		grpUmlDoc.setLayout(new GridLayout(3, false));
+		grpUmlDoc.setLayoutData(new GridData(SWT.FILL, SWT.CENTER, true, false, 1, 1));
+		
+		btnGenerateUmlDoc = new Button(grpUmlDoc, SWT.CHECK);
+		btnGenerateUmlDoc.setLayoutData(new GridData(SWT.LEFT, SWT.CENTER, false, false, 2, 1));
+		btnGenerateUmlDoc.addSelectionListener(new SelectionAdapter() {
+			@Override
+			public void widgetSelected(SelectionEvent e) {
+				validatePage();
+			}
+		});
+		btnGenerateUmlDoc.setText("generate uml doc");
+		new Label(grpUmlDoc, SWT.NONE);
+		
+		Label lblNewLabel = new Label(grpUmlDoc, SWT.NONE);
+		lblNewLabel.setText("document target");
+		
+		targetText = new Text(grpUmlDoc, SWT.BORDER);
+		targetText.addModifyListener(new ModifyListener() {
+			public void modifyText(ModifyEvent e) {
+				validatePage();
+			}
+		});
+		targetText.setLayoutData(new GridData(SWT.FILL, SWT.CENTER, true, false, 1, 1));
+		
+		Button btnNewButton = new Button(grpUmlDoc, SWT.NONE);
+		btnNewButton.addSelectionListener(new SelectionAdapter() {
+			@Override
+			public void widgetSelected(SelectionEvent e) {
+				handleChooseContainer(targetText, "select target container");
+			}
+		});
+		btnNewButton.setText("select");
+		
+		Label lblNewLabel_1 = new Label(grpUmlDoc, SWT.NONE);
+		lblNewLabel_1.setText("image url");
+		
+		imageUrlText = new Text(grpUmlDoc, SWT.BORDER);
+		imageUrlText.addModifyListener(new ModifyListener() {
+			public void modifyText(ModifyEvent e) {
+				validatePage();
+			}
+		});
+		imageUrlText.setLayoutData(new GridData(SWT.FILL, SWT.CENTER, true, false, 2, 1));
+		
+	}
 
 	@Override
 	public void setDefaults(ILaunchConfigurationWorkingCopy configuration) {
 		configuration.setAttribute(GENERATE_UML_DOC, false);
 		configuration.setAttribute(GENERATE_UML_DOC_TARGET, "doc");
+		configuration.setAttribute(GENERATE_UML_DOC_IMAGE_URL, "");
 	}
 
 	@Override
 	public void initializeFrom(ILaunchConfiguration configuration) {
 		try {
 			btnGenerateUmlDoc.setSelection(configuration.getAttribute(GENERATE_UML_DOC, false));
-			text.setText(configuration.getAttribute(GENERATE_UML_DOC_TARGET, "doc"));
+			targetText.setText(configuration.getAttribute(GENERATE_UML_DOC_TARGET, "doc"));
+			imageUrlText.setText(configuration.getAttribute(GENERATE_UML_DOC_IMAGE_URL, ""));
 		} catch (CoreException e) {
 			Activator.logError("Error while initialize launch config.", e);
 		}
 	}
-....
+
+	@Override
+	public void performApply(ILaunchConfigurationWorkingCopy configuration) {
+		configuration.setAttribute(GENERATE_UML_DOC, btnGenerateUmlDoc.getSelection());
+		configuration.setAttribute(GENERATE_UML_DOC_TARGET, targetText.getText());
+		configuration.setAttribute(GENERATE_UML_DOC_IMAGE_URL, imageUrlText.getText());
+	}
+
+	/*
+	 * (non-Javadoc)
+	 * 
+	 * @see org.eclipse.debug.ui.ILaunchConfigurationTab#getName()
+	 */
+	@Override
+	public String getName() {
+		return "uml usecase doc";
+	}
+}	
 ```
 
-See how the configuration attributes correspond to the defined values of the  _de.urszeidler.eclipse.solidity.um2solidity.m2t_ extension points.
+See how the configuration attributes correspond to the defined values of the  _de.urszeidler.eclipse.solidity.um2solidity.m2t_ extension points. We use another parameter which will be used inside of the model to text transformation. The parameter is called **GENERATE_UML_DOC_IMAGE_URL** and it takes a string for the use case image url. 
 
+```markdown
+[comment encoding = UTF-8 /]
+[**
+ * The documentation of the module generateUseCasesDoc.
+ */]
+[module generateUseCasesDoc('http://www.eclipse.org/uml2/5.0.0/UML')]
+
+[import de::urszeidler::eclipse::solidity::util::uml2service /]
+[import de::urszeidler::eclipse::solidity::templates::generateMarkDown /]
+
+[**
+ * The documentation of the template generateElement.
+ * @param aModel
+ */]
+[template public generateElement(aModel : Model)]
+[comment @main/]
+[file (aModel.name+'-usecases.md', false, 'UTF-8')]
+# [aModel.name/] use cases
+
+[printImageUrl(aModel)/]
+
+## actors
+
+|Actor name|use cases|doc|
+|---|---|---|
+[for (a : Actor | Actor.allInstances())]
+|[a.name/]|[for (uc : UseCase | useCasesForActor(a))separator (', ')][uc.name/][/for]|[a.printSingleLineDoc()/]|
+[/for]
+
+
+## use cases
+
+[for (uc : UseCase | UseCase.allInstances())]
+### [uc.name/]
+
+[uc.printDoc()/]
+used by: [for (a : Actor | actorsForUseCase(uc))separator (', ')][a.name/][/for]
+
+[/for]
+[/file]
+[/template]
+
+
+[template public printImageUrl(m : Model) ? (not (m.getImageUrl().oclIsUndefined() or m.getImageUrl()=''))]
+![ '[' /]modelImage[ ']' /]([m.getImageUrl()/]) 
+[/template]
+
+[query public useCasesForActor(actor : Actor) : Sequence(UseCase) = Usage.allInstances()
+	->select(u: Usage| u.client->includes(actor))
+	->collect(u: Usage| u.supplier)->flatten()
+	->selectByType(UseCase)
+	->asSequence()
+   /]
+
+[query public actorsForUseCase(uc : UseCase) : Sequence(Actor) = Usage.allInstances()
+	->select(u: Usage| u.supplier->includes(uc))
+	->collect(u: Usage| u.client)->flatten()
+	->selectByType(Actor)
+	->asSequence()
+   /]
+
+[query public getImageUrl(element : NamedElement) : String = getConfigurationParameter(element, 'GENERATE_UML_DOC_IMAGE_URL') /]
+```
