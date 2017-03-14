@@ -111,7 +111,7 @@ public class UmlDocLaunchConfigurationTab extends AbstractUml2SolidityLaunchConf
 			btnGenerateUmlDoc.setSelection(configuration.getAttribute(GENERATE_UML_DOC, false));
 			text.setText(configuration.getAttribute(GENERATE_UML_DOC_TARGET, "doc"));
 		} catch (CoreException e) {
-			Activator.logError("Error while initalize launch config.", e);
+			Activator.logError("Error while initialize launch config.", e);
 		}
 	}
 ....
