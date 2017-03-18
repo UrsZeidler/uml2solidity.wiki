@@ -2,7 +2,7 @@
 
 With the 1.1.0 release two extension points are introduced to register your own model to text transformation and provide a launch configuration for it.
 
-This way it is possible to add your own acceleo transformation to the generation process.
+This way it is possible to add your own acceleo transformation to the generation process. For an introduction  on acceleo see [here](https://wiki.eclipse.org/Acceleo/Getting_Started), for the launch configuration see [here](http://help.eclipse.org/neon/index.jsp?topic=%2Forg.eclipse.jdt.doc.user%2Ftasks%2Ftasks-java-local-configuration.htm).
 
 The **de.urszeidler.eclipse.solidity.um2solidity.m2t** extension point let you register an acceleo generator to be a part of the uml2solidity generation process. 
 
