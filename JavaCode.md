@@ -4,16 +4,24 @@ Start the code generation per [launch configuration](LaunchConfig).
 
 The java codes uses the [eth-contract-api](https://github.com/adridadou/eth-contract-api) to access and interact with the blockchain. So it supports native [ethereumj](https://github.com/ethereum/ethereumj) blockchains and also rcp (throu [web3j](https://github.com/web3j/web3j)) based access. So checkout his [wiki](https://github.com/adridadou/eth-contract-api/wiki) also. Change or configure the used access implementation in the [EthereumInstance](#ethereuminstance).   
 
+With the 1.1.2 release the generated java code changed to the [eth-propeller-core
+](https://github.com/adridadou/eth-propeller-core) which uses both implementations [eth-propeller-ethj
+](https://github.com/adridadou/eth-propeller-ethj) and [eth-propeller-web3j
+](https://github.com/adridadou/eth-propeller-web3j). As this is the follow-up project for eth-contract-api most of the code stays the same.
+
 The generated code fall in two parts, the model/deployer and the test code.
 To use the solidity code in the deployer place the solidity code and or the compiled json in the src/resource folder.
 
 compatibility matrix
 
-|uml2solidity|eth-contract-api|
-|----|----|
-|1.0.10|0.16|
-|1.0.9|0.16|
-|1.0.8|0.9|
+|uml2solidity|eth-contract-api|ethereum-propeller|
+|----|----|----|
+|1.1.2|-|0.12|
+|1.1.1|0.16|-|
+|1.1.0|0.16|-|
+|1.0.10|0.16|-|
+|1.0.9|0.16|-|
+|1.0.8|0.9|-|
 
 ### model code
 
@@ -30,7 +38,7 @@ The same is true for events defined by the contract. The naming schema for the e
 	
 	String description();
 	
-	org.adridadou.ethereum.values.EthAddress owner();
+	org.adridadou.ethereum.propeller.values.EthAddress owner();
 	
 	Integer count();
 
@@ -42,7 +50,7 @@ The same is true for events defined by the contract. The naming schema for the e
 	**/
 	java.util.concurrent.CompletableFuture<Void> addEntry(String _version,String _checksum);
 	
-	java.util.concurrent.CompletableFuture<Void> changeOwner(org.adridadou.ethereum.values.EthAddress newOwner);
+	java.util.concurrent.CompletableFuture<Void> changeOwner(org.adridadou.ethereum.propeller.values.EthAddress newOwner);
 	
 	ReturnGetEntry_string_string_uint getEntry(Integer id);
 
